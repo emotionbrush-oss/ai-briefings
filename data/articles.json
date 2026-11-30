@@ -8332,5 +8332,75 @@
       "전력반도체",
       "부품"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "category": "bottleneck",
+    "title": "트렌드포스 \"AI발 MLCC 품귀, GPU 보드 넘어 CPU·광모듈까지 확산\"…1분기 계약가 비수기에도 상승 전망",
+    "summary": "트렌드포스는 통상 비수기인 2027년 1분기에도 MLCC 계약가격이 오를 것으로 전망했다. 소비자용 주문은 4분기 전 분기 대비 20~25% 줄었지만, 고용량 부품 부족이 GPU 보드에서 CPU 전원회로·스위치·광모듈용 통신급 부품으로 번졌고 무라타·다이요유덴의 증설은 2028년으로 밀려 품귀가 내년 상반기까지 이어질 것으로 봤다.",
+    "source": "TechNews (TrendForce)",
+    "url": "https://technews.tw/2026/11/30/mlcc-contract-price-hikes-1q27-consumer-order-decline-ai-shortage",
+    "lang": "zh",
+    "labels": [
+      "MLCC",
+      "부품"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "category": "bottleneck",
+    "title": "\"AI 병목, 메모리 칩에서 전력으로\"…NH투자증권 \"2028년 美 전력 15.6GW 부족\"",
+    "summary": "2026년 AI 인프라의 최대 병목이 메모리였다면 2027~2028년에는 전력과 계통 접속이 가장 부족한 자원이 될 것이라는 전망이 나왔다. NH투자증권은 발표된 발전소가 모두 지어져도 2028년 미국에서 약 15.6GW가 부족하며, 발표된 공급 용량 중 실제 착공에 들어간 비율은 22%에 그친다고 분석했다.",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/202611296999i",
+    "lang": "ko",
+    "labels": [
+      "전력"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "category": "bottleneck",
+    "title": "국내 AI 데이터센터 2030년 최대 4.2배 성장 전망…수도권은 전력 못 구해 비수도권으로 이동",
+    "summary": "그로쓰리서치는 2026년 10월 기준 945MW인 국내 AI 데이터센터 운영 용량이 2030년까지 최대 4.2배로 늘어날 것으로 전망했다. 다만 수도권은 전력 공급 신청 대부분이 공급 불가 판정을 받는 등 계통 여력이 바닥나 투자가 전력을 확보한 비수도권으로 몰리고 있으며, 발전기·전력설비 기업이 수혜를 볼 것으로 내다봤다.",
+    "source": "스페셜타임스",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491879",
+    "lang": "ko",
+    "labels": [
+      "전력",
+      "전력망"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "category": "bottleneck",
+    "title": "아일랜드 데이터센터가 더블린 전력망 잠식…주택 공급 지연·통근철도 'DART+' 차질 우려",
+    "summary": "아일랜드 공영방송 RTÉ 탐사보도팀은 데이터센터가 더블린 지역의 가용 계통 용량 상당 부분을 차지하면서 신규 주택 전력 연결이 늦어지고 있다고 보도했다. 전철화 사업인 DART+ 등 공공 교통 인프라도 전력 확보 문제로 위험에 처할 수 있다고 지적했다.",
+    "source": "RTÉ",
+    "url": "https://rte.ie/news/investigations-unit/2026/1130/1600803-data-centres-strain-grid-amid-housing-delays-and-risks-to-dart",
+    "lang": "en",
+    "labels": [
+      "전력망"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "category": "service",
+    "title": "퀀놈 자회사 XDT, 추론기업 인퍼클리어와 최대 2억 달러 규모 5년 AI 컴퓨팅 서비스 의향서 체결",
+    "summary": "퀀놈 테크놀로지스의 자회사 XDT가 AI 추론 서비스 기업 인퍼클리어와 128개 노드 전용 매니지드 클러스터를 5년간 제공하는 의향서(LOI)를 체결했다. 최소 이용료는 연 약 4,040만 달러, 60개월 총 2억180만 달러이며 6,050만 달러 규모 용량 예약 선급금도 포함됐으나, 구속력 없는 의향서로 본계약 체결이 전제다.",
+    "source": "GlobeNewswire (Quanome)",
+    "url": "https://www.globenewswire.com/news-release/2026/11/30/3411891/0/en/quanome-s-xdt-signs-200-million-ai-computing-services-loi-with-inferclear.html",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-11-30",
+    "category": "other",
+    "title": "러시아 연료난 지속…상트페테르부르크 주유소, 이집트산 휘발유 판매 시작",
+    "summary": "우크라이나의 정유시설 공습 여파로 러시아 연료 공급난이 이어지면서 상트페테르부르크 주유소들이 이집트산 수입 휘발유를 팔기 시작했다. 로스네프트 주유소에서는 11월 초부터 AI-92·AI-95 휘발유 판매 한도가 유지되고 있으며, 전문가들은 수입만으로는 부족 사태가 크게 완화되지 않을 것으로 보고 있다.",
+    "source": "Meduza",
+    "url": "https://meduza.io/en/news/2026/11/30/russia-s-fuel-crisis-continues-as-st-petersburg-gas-stations-begin-selling-egyptian-gasoline",
+    "lang": "en",
+    "labels": []
   }
 ]
