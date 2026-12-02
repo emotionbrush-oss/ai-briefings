@@ -8451,5 +8451,99 @@
     "url": "https://ctvnews.ca/business/article/america-is-running-out-of-uncrustables",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-02",
+    "category": "bottleneck",
+    "title": "AWS CEO \"AI 수요가 공급을 훨씬 웃돌아\"…칩·데이터센터·메모리·디스크 연쇄 제약",
+    "summary": "맷 가먼 AWS CEO가 re:Invent 기간 인터뷰에서 고객들이 AI 컴퓨팅 용량 부족을 호소하고 있으며 수요가 공급을 크게 앞선다고 밝혔다. 그는 칩, 데이터센터, 메모리, 디스크가 차례로 병목이 되는 '제약의 사슬'을 언급했고, AWS는 14초마다 AI 칩 하나를 설치하며 향후 2년간 엔비디아 GPU 200만 개를 추가할 계획이다.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-matt-garman-says-the-ai-crunch-is-getting-worse-far-more-demand-than-supply-165215380.html",
+    "lang": "en",
+    "labels": [
+      "GPU물량",
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "bottleneck",
+    "title": "인텔 CFO \"데이터센터 CPU 공급 부족 2027년 상반기까지\"…재고 거의 소진",
+    "summary": "데이브 진스너 인텔 CFO가 UBS 기술·AI 콘퍼런스에서 데이터센터용 CPU 공급이 2027년 상반기까지 빠듯하며 내년 수요를 모두 충족하기 어렵다고 밝혔다. 그래나이트 래피즈 생산능력을 2배 이상 늘리고 아일랜드 웨이퍼 생산도 확대하지만 신규 설비는 2027년 하반기에야 가동되고, 서버 CPU 코어당 가격은 내년에도 오를 전망이다.",
+    "source": "Investing.com",
+    "url": "https://www.investing.com/news/transcripts/intel-at-ubs-tech-conference-supply-pinch-clouds-2027-growth-93CH-5059829",
+    "lang": "en",
+    "labels": [
+      "CPU"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "bottleneck",
+    "title": "로이터 \"메가스피드 내부 기록에 133억 달러 규모 엔비디아 AI 장비 거래\"…알리바바 자회사 연루",
+    "summary": "로이터가 싱가포르 메가스피드의 내부 기록을 분석한 결과 미국 대중국 수출통제 대상인 엔비디아 AI 하드웨어 관련 계약이 133억 달러 규모로 확인됐다고 보도했다. 최대 거래는 알리바바 싱가포르 자회사 에이펙스와의 연산력 공급 계약으로, 해외 데이터센터 원격 이용 방식이었으며 미국은 11월 23일 두 회사를 블랙리스트에 올렸다.",
+    "source": "The Business Standard (로이터 인용)",
+    "url": "https://www.tbsnews.net/world/megaspeed-records-reveal-133b-nvidia-deals-involving-alibaba-unit-inspur-linked-supplier",
+    "lang": "en",
+    "labels": [
+      "규제",
+      "GPU물량"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "tech",
+    "title": "엔비디아·스페이스X, 우주용 AI 랙 '카이버 갤럭시' 공개…루빈 GPU 72개를 궤도로",
+    "summary": "엔비디아가 스페이스X와 공동 설계한 우주 등급 '베라 루빈 NVL72' 랙 '카이버 갤럭시'를 발표했다. 지상 랙과 같은 연산 밀도를 3분의 1 부피에 담았고, 방사선 내성·비트 오류 복구와 액체 냉각 루프·전개형 방열판을 갖춰 태양광 전력으로 구동되며, 스페이스X '스타마인드' 위성에 탑재돼 2027년 발사가 목표다.",
+    "source": "NVIDIA Newsroom",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+    "lang": "en",
+    "labels": [
+      "우주",
+      "냉각"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "tech",
+    "title": "오픈AI, SB에너지 데이터센터에 자체 추론칩 '할라페뇨' 300MW 배치 협상",
+    "summary": "디인포메이션 보도에 따르면 오픈AI가 소프트뱅크 계열 SB에너지가 텍사스에 짓는 1.2GW 데이터센터 부지를 임차해 브로드컴과 공동 개발한 추론용 ASIC '할라페뇨'를 약 300MW 규모로 설치하는 방안을 논의 중이다. 엔비디아 GPU 의존도를 낮추려는 행보로, SB에너지는 건설 자금 수십억 달러를 대출로 조달하는 방안을 협의하고 있다.",
+    "source": "TradingView (Seeking Alpha)",
+    "url": "https://www.tradingview.com/news/seekingalpha:30152f9d0094b:0-openai-discusses-leasing-sb-energy-data-center-for-jalape-o-ai-chips-report/",
+    "lang": "en",
+    "labels": [
+      "ASIC",
+      "전력"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "category": "service",
+    "title": "영국 프라이오리티 인텔리전스, 경마협회와 3년 AI 계약…2027회계연도 계약매출이 올해 전체 넘어",
+    "summary": "영국 AI 기업 프라이오리티 인텔리전스가 경마 관련 단체 RCA와 3년 AI 계약을 따내며 실적 전망을 높였다. 이로써 2027회계연도 확보 계약매출이 70만 파운드로, 2026회계연도 전체 매출 68만 파운드를 이미 넘어섰다.",
+    "source": "Share Talk",
+    "url": "https://www.share-talk.com/pri0r1ty-intelligence-wins-three-year-ai-contract-and-lifts-revenue-expectations/",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-02",
+    "category": "other",
+    "title": "애플 매장, 폴더블 '아이폰 듀오' 수리용 화면·부품 부족…\"곧 해소\" 내부 메모",
+    "summary": "블룸버그에 따르면 애플 직영 매장들이 10월 출시된 아이폰 듀오의 교체용 내부 디스플레이 등 수리 부품 부족을 겪고 있다. 수리 시 힌지·내부 화면·배터리 2개를 함께 교체해야 해 부품 소요가 크며, 신제품 공급은 개선됐지만 화면 파손 수리 수요가 계속 들어오고 있다.",
+    "source": "iPhone in Canada (블룸버그 인용)",
+    "url": "https://www.iphoneincanada.ca/2026/12/02/iphone-duo-screen-repair-parts-shortage/",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-02",
+    "category": "other",
+    "title": "우크라이나, 올겨울 모든 시나리오에서 전력 부족…최대 6.67GW 적자 전망",
+    "summary": "우크라이나 에너지 싱크탱크 DiXi그룹은 올겨울 온화한 날씨에서도 최대 2.57GW, 러시아 공격 강화 시 5.67GW, 혹한까지 겹치면 6.67GW의 전력 부족이 발생할 수 있다고 분석했다. 12월 2일에는 키이우와 인근 지역에서 비상 정전이 시행됐다.",
+    "source": "UA.NEWS",
+    "url": "https://ua.news/en/ukraine/vzimku-ukrayinu-chekaie-defitsit-elektroenergiyi-za-bud-iakogo-stsenariiu-analitiki",
+    "lang": "en",
+    "labels": []
   }
 ]
