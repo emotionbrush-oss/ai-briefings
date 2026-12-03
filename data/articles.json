@@ -8545,5 +8545,93 @@
     "url": "https://ua.news/en/ukraine/vzimku-ukrayinu-chekaie-defitsit-elektroenergiyi-za-bud-iakogo-stsenariiu-analitiki",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-03",
+    "category": "bottleneck",
+    "title": "마이크론 CEO \"D램 공급난 2028년까지 지속\"…낸드 계약가는 23개월 만에 첫 하락",
+    "summary": "마이크론 최고경영자는 2027~2028년 D램 공급 증가율이 20%대 초반에 머물러 수급이 올해보다 더 빡빡해질 것이라고 밝혔다. 반면 11월 낸드 계약가격은 8% 하락해 23개월 만에 처음 내려갔고, DDR4 현물가도 약세를 보이는 등 메모리 품목별로 온도차가 나타나고 있다.",
+    "source": "Tech Times",
+    "url": "https://www.techtimes.com/articles/332044/20261203/micron-says-dram-shortage-lasts-through-2028-nand-contract-prices-fall-8-november.htm",
+    "lang": "en",
+    "labels": [
+      "메모리",
+      "낸드"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "category": "bottleneck",
+    "title": "美 텍사스 덴턴시, 신규 데이터센터 90일 모라토리엄 만장일치 통과",
+    "summary": "텍사스주 덴턴 시의회가 전기요금 부담, 환경 영향, 전력망 신뢰성 우려를 이유로 신규 데이터센터 개발을 90일간 중단하는 모라토리엄을 만장일치로 승인했다. 시 전력공사와 상하수도 서비스 지역 내 신규 프로젝트에 적용되며, 미국 각지에서 지방정부의 데이터센터 규제가 확산되는 흐름의 연장선이다.",
+    "source": "CBS Texas",
+    "url": "https://www.cbsnews.com/texas/news/denton-data-center-moratorium-12-2-2026/",
+    "lang": "en",
+    "labels": [
+      "규제",
+      "전력"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "category": "tech",
+    "title": "GS네오텍·LG전자, AI 데이터센터 액체냉각 시장 공동 공략 MOU",
+    "summary": "GS네오텍과 LG전자가 AI 데이터센터 액체냉각 사업 협력을 위한 업무협약을 맺고 설계 초기 단계부터 공동 엔지니어링, 시공, 통합 운영까지 함께하기로 했다. GS네오텍은 BIM 기반 엔지니어링과 시공 역량을, LG전자는 엔비디아 인증을 받은 대용량 냉각수분배장치(CDU) 등 냉각 솔루션을 맡는다.",
+    "source": "테크월드",
+    "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410536",
+    "lang": "ko",
+    "labels": [
+      "냉각"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "category": "service",
+    "title": "프로티나, 국내 AI 연구기관과 'AI 바이오파운드리' 첫 계약…항체 검증 사업 본격화",
+    "summary": "AI 신약개발 기업 프로티나가 국내 AI 연구기관과 첫 AI 바이오파운드리 계약을 체결했다. 연구기관이 AI로 설계한 대량의 항체 서열을 자체 분석 플랫폼 'SPID'로 검증하고, 항원-항체 결합 여부와 강도 등 실험 데이터를 공급하는 구조로 AI 설계-실험 검증 서비스의 상업화가 시작됐다.",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/202612036277i",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-03",
+    "category": "service",
+    "title": "마키나락스, 충남테크노파크 제조 AIOps 사업 27억5천만원 규모 수주",
+    "summary": "산업용 AI 기업 마키나락스가 충남테크노파크의 노코드 기반 제조 AIOps 서비스 인프라 사업을 총 27억5000만원 규모로 수주하고 1차년도 13억원 계약을 체결했다. 충남 지역 중소 제조기업들이 AI 인프라를 공동 활용해 AI 전환을 추진하도록 지원하는 사업이다.",
+    "source": "파이낸셜뉴스",
+    "url": "https://www.fnnews.com/news/202612031055320703",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-03",
+    "category": "service",
+    "title": "AZIO AI, 엔비디아 B300 576개 규모 9,010만 달러 기업용 GPU 클라우드 계약",
+    "summary": "AZIO AI가 한 기업 고객과 엔비디아 블랙웰 울트라 B300 GPU 576개를 2031년 7월까지 제공하는 9,010만 달러 규모의 GPU 클라우드 컴퓨팅 계약을 체결했다고 밝혔다. 회사는 이후 이 계약과 관련해 440만 달러의 추가 선수금도 받았다고 공시했다.",
+    "source": "GlobeNewswire (AZIO AI)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/01/3413347/0/en/azio-ai-90-1-million-enterprise-gpu-cloud-agreement-covers-576-nvidia-b300-blackwell-ultra-gpus-through-july-2031.html",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-03",
+    "category": "other",
+    "title": "맥킨지 \"美 방산 생산 차질, 설비 부족보다 공급망·자금 문제\"…응답 기업 80% 주문 거절·지연",
+    "summary": "맥킨지 조사에 따르면 미국 방산업체 응답자의 약 80%가 생산능력에 여유가 있는데도 주문을 거절하거나 지연시킨 경험이 있었다. 핵심 병목은 설비 자체보다 협력업체의 재무 여력 부족과 부품 납기 지연으로 지목됐다.",
+    "source": "National Defense Magazine",
+    "url": "https://www.nationaldefensemagazine.org/articles/2026/12/2/defense-production-shortfalls-go-beyond-capacity-mckinsey-finds",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-03",
+    "category": "other",
+    "title": "남아공 인권위 \"가우텡주 공공 클리닉서 의약품 48종 품귀\"",
+    "summary": "남아프리카공화국 인권위원회(SAHRC)가 가우텡주 웨스트랜드와 에쿠르훌레니 지역 공공 클리닉에서 약 48종의 의약품이 부족하다고 지적했다. 위원회는 보건부 장관에게 품귀 원인과 재고 데이터를 제출하라고 요구했다.",
+    "source": "IOL (The Star)",
+    "url": "https://iol.co.za/the-star/news/2026-12-03-sahrc-flags-shortages-of-48-medicines-in-parts-of-gauteng",
+    "lang": "en",
+    "labels": []
   }
 ]
