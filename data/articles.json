@@ -8728,5 +8728,75 @@
     "url": "https://taipeitimes.com/News/taiwan/archives/2026/12/05/2003868931",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-05",
+    "category": "bottleneck",
+    "title": "테슬라, 메모리 대역폭 한계로 자율주행칩 'AI4.5' 개발 중단…AI5·AI6로 선회",
+    "summary": "디인포메이션은 테슬라가 메모리 대역폭 문제에 부딪혀 차세대 자율주행칩 AI4.5 개발을 접었다고 보도했고, 로이터가 이를 인용했다. 머스크는 메모리 비용과 대역폭 제약 때문에 칩 메모리를 32GB에서 24GB로 줄였으며 저장장치 가격 상승으로 기존 AI4 하드웨어 원가가 두 배가 됐다고 언급했다. 테슬라는 AI4.5 대신 AI5·AI6 설계를 차량용으로 개조하는 방안을 검토 중이다.",
+    "source": "TradingView (로이터 인용)",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E01U:0-tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues-the-information-reports/",
+    "lang": "en",
+    "labels": [
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "category": "bottleneck",
+    "title": "디지타임스 \"AI 광통신용 레이저 부족, 2029년까지 이어질 수도\"…2027년 트랜시버 출하 최대 제약",
+    "summary": "디지타임스 테크포럼에서 애널리스트는 2027년 AI 광트랜시버 출하를 가로막는 최대 요인으로 인화인듐(InP) 기반 EML·CW 레이저 부족을 꼽고, 본격 해소는 2029년 이전에는 어렵다고 전망했다. 루멘텀·코히런트 등 주요 공급사의 AI 광부품 생산능력은 이미 2029년 초까지 예약이 찬 상태로 전해졌다.",
+    "source": "DIGITIMES",
+    "url": "https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html",
+    "lang": "en",
+    "labels": [
+      "광인터커넥트",
+      "부품"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "category": "bottleneck",
+    "title": "증권가 \"메모리 공급 부족 최소 2028년까지\"…신규 팹 실효 공급은 2029년 상반기",
+    "summary": "증권가 애널리스트는 신규 공장을 가동해도 실제 칩 출하까지 1년 반 이상 걸려 증설 효과가 2029년 상반기에야 나타날 것이라며, 최소 2028년까지 수요가 공급을 앞서는 구도가 이어진다고 분석했다. 공급 과잉 우려는 증설 시차와 생산 효율을 근거로 일축했고, 삼성전자·SK하이닉스 주가는 상반기까지 우상향할 것으로 내다봤다.",
+    "source": "뉴시스 (네이트 뉴스)",
+    "url": "https://m.news.nate.com/view/20261204n00050",
+    "lang": "ko",
+    "labels": [
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "category": "tech",
+    "title": "에야 랩스·미디어텍, TSMC 'COUPE' 기반 광엔진 3종 테이프아웃…AI 스케일업용 CPO·NPO 겨냥",
+    "summary": "에야 랩스와 미디어텍이 TSMC의 실리콘 포토닉스 패키징 플랫폼 COUPE 위에서 공동 개발한 광엔진 포트폴리오의 테이프아웃을 완료했다고 12월 2일 발표했다. OCI-MSA 1·2세대와 파장당 200Gbps PAM4 CWDM 변형을 포함해 공동 패키지 광학(CPO)과 근접 패키지 광학(NPO)을 모두 지원하며, 미디어텍은 SerDes·ASIC, 에야 랩스는 광엔진 설계와 양산을 맡는다. 다음 단계는 고객 평가용 첫 실리콘 확보다.",
+    "source": "NeoTeo",
+    "url": "https://www.neoteo.com/en/ayar-labs-and-mediatek-announce-optical-engine-tape-out",
+    "lang": "en",
+    "labels": [
+      "광인터커넥트",
+      "패키징"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "category": "service",
+    "title": "S2W, 싱가포르 정부기관과 안보·보안 AI 3년 공급 재계약…수사 특화 AI 에이전트 추가",
+    "summary": "보안 AI 기업 S2W가 싱가포르 정부기관과 안보 AI 플랫폼 '자비스(XARVIS)'와 보안 AI 솔루션 '퀘이사(QUAXAR)'에 대한 3년 공급 재계약을 체결했다. 2024년 첫 계약 이후 연장된 것으로, 이번에는 9월 출시한 수사 특화 AI 에이전트 '디알아이(DRI)'가 새로 포함됐다.",
+    "source": "아이뉴스24",
+    "url": "https://inews24.com/view/2033152",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-05",
+    "category": "other",
+    "title": "코뱅크 \"美 소 사육두수 1951년 이후 최저…쇠고기 공급난 2027년까지 지속\"",
+    "summary": "미국 농업금융기관 코뱅크는 소 사육두수 감소세는 멈췄지만 의미 있는 재건은 아직 시작되지 않았다며, 가뭄·목초지 악화·사료 부족이 증식을 가로막고 있다고 분석했다. 높은 가격에도 소비 수요가 견조해 쇠고기 가격 강세가 2027년까지 이어지고, 본격적인 사육두수 회복은 2028년에나 가능할 것으로 내다봤다.",
+    "source": "GlobeNewswire (CoBank)",
+    "url": "https://globenewswire.com/news-release/2026/12/03/3415103/0/en/beef-supply-challenges-persist-as-consumer-demand-remains-strong-despite-higher-prices.html",
+    "lang": "en",
+    "labels": []
   }
 ]
