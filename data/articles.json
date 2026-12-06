@@ -8798,5 +8798,84 @@
     "url": "https://globenewswire.com/news-release/2026/12/03/3415103/0/en/beef-supply-challenges-persist-as-consumer-demand-remains-strong-despite-higher-prices.html",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-06",
+    "category": "bottleneck",
+    "title": "트럼프, 데이터센터에 전력망 비용 전액 부담시키는 인허가 개혁법 'BAAJA' 서명",
+    "summary": "트럼프 대통령이 12월 3일 초당적 인허가 개혁법(BAAJA)에 서명해, 전력회사가 데이터센터 전력 공급에 드는 추가 비용을 일반 소비자에게 전가하지 못하게 됐다. 연방에너지규제위원회(FERC)는 90일 안에 세부 요금 규칙을 제안해야 하며, 그리드 스트래티지스는 신규 데이터센터가 10년간 약 550억 달러의 송전 비용을 부담할 것으로 추산했다. 송전선·발전소 환경심사 절차 간소화도 담겨 전력 인프라 병목 완화의 출발점이 될지 주목된다.",
+    "source": "Runtime Wire",
+    "url": "https://runtimewire.com/article/trump-signs-baaja-into-law-making-data-centers-pay-their-own-grid-costs",
+    "lang": "en",
+    "labels": [
+      "전력망",
+      "규제"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "category": "bottleneck",
+    "title": "AMD CFO \"AI 수요가 여전히 공급 웃돌아\"…2027년 물량은 메모리·기판·패키징까지 확보",
+    "summary": "AMD 진 후 CFO는 12월 1일 UBS 기술·AI 콘퍼런스에서 고객 수요가 공급 가능 물량을 계속 넘어서고 있어 공급망과 증설 협의를 이어가고 있다고 밝혔다. 2027년 전망치는 메모리, 기판, 첨단 패키징 공급이 모두 확보된 상태이며 내년 전사 매출 성장률은 80%를 넘을 것으로 내다봤다. 마크 페이퍼마스터 CTO는 일부 메모리 업체가 공급 부족이 2030년까지 갈 수 있다고 본다고 전했다.",
+    "source": "Investing.com",
+    "url": "https://in.investing.com/news/stock-market-news/amd-at-ubs-tech-and-ai-conference-ai-demand-lifts-outlook-93CH-5733377",
+    "lang": "en",
+    "labels": [
+      "메모리",
+      "패키징"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "category": "tech",
+    "title": "SK하이닉스 \"내년 1월 HBF 새 규격 공개\"…구글과 협력 확대, GPU 비결합 방식도 검토",
+    "summary": "SK하이닉스 이승필 부사장은 샌디스크·구글 등과 함께 표준화 중인 고대역폭플래시(HBF)의 새 기술 규격을 내년 1월 공개할 계획이라고 밝혔다. 고객사들이 HBF 채택을 위해 GPU 구조를 바꾸는 데 부담을 느끼는 만큼, GPU 직결 방식 외에 별도 고속 연결망이나 AI 가속기 카드 탑재 방식도 검토하고 있다. HBM 공급난 속 추론용 대용량 메모리 대안으로 HBF 상용화 준비가 본격화하는 모습이다.",
+    "source": "아이뉴스24",
+    "url": "https://inews24.com/view/2033187",
+    "lang": "ko",
+    "labels": [
+      "HBF",
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "category": "service",
+    "title": "길리어드, 제네시스 몰레큘러 AI와 신약개발 협력 확대…선급금 2,500만 달러·마일스톤 최대 13억 달러",
+    "summary": "길리어드 사이언스가 AI 신약개발 기업 제네시스 몰레큘러 AI와의 협력 대상 표적을 2개 추가해 총 5개로 늘렸다. 제네시스는 선급금 2,500만 달러를 받고, 5개 표적 전체에서 최대 13억 달러의 마일스톤을 받을 수 있다. 빅파마가 AI 기반 신약 탐색 계약 규모를 키우며 상업적 수요를 재확인한 사례다.",
+    "source": "BioSpace",
+    "url": "https://www.biospace.com/press-releases/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-06",
+    "category": "service",
+    "title": "일라이 릴리, AI 항체 설계 기업 바이오로직 디자인과 10억 달러 규모 연구 계약",
+    "summary": "세계 최초로 AI 설계 항체를 임상에 진입시킨 이스라엘 바이오기업 바이오로직 디자인이 일라이 릴리와 10억 달러 규모의 신약 연구 계약을 맺었다. 양측은 두 팔이 서로 다른 질병 표적에 결합하는 차세대 항체 '멀티바디' 개발에 집중한다. AI 신약개발 분야에서 대형 제약사 계약이 잇따르고 있다.",
+    "source": "Haaretz",
+    "url": "https://www.haaretz.com/israel-news/business/economy-finance/2026-12-02/ty-article/.premium/u-s-drugmaker-eli-lilly-signs-1-billion-ai-drug-deal-with-israeli-biotech/000001a2-36a8-dd69-a7fb-b7fd802a0000",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-06",
+    "category": "service",
+    "title": "한화시스템, 국방 초거대 AI 기반 지휘통제체계 개발 본계약…2030년까지 국방 특화 LLM 구축",
+    "summary": "한화시스템이 국방기술진흥연구소가 발주한 '초거대 인공지능 기반 지휘통제체계 기술 개발 사업' 본계약을 체결했다고 12월 1일 밝혔다. 초거대 AI 모델·플랫폼과 데이터 패브릭·지식베이스 구축 두 과제를 주도하며, 네이버클라우드·NHN클라우드 등과 2030년까지 전장 분석과 작전방안 수립을 AI로 지원하는 체계를 개발한다. 우선협상 단계 보도 기준 사업 규모는 약 242억 원이다.",
+    "source": "머니투데이",
+    "url": "https://www.mt.co.kr/en/industry/2026/12/01/2026120109071081955",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-06",
+    "category": "other",
+    "title": "美 도요타 RAV4 품귀 지속…딜러 재고 바닥, 2027년 사상 최대 생산으로 해소 계획",
+    "summary": "하이브리드 전용으로 바뀐 신형 RAV4의 공장 설비 전환이 지연되면서 미국 딜러 재고가 거의 소진된 상태다. 관세 부담까지 겹친 가운데 도요타는 2027년 사상 최대 생산량을 계획해 품귀를 해소한다는 방침이다. 앞서 도요타는 공급 부족으로 딜러들에게 다른 차종을 권하도록 요청하기도 했다.",
+    "source": "autoevolution",
+    "url": "https://www.autoevolution.com/news/toyota-s-rav4-shortage-will-end-in-2027-with-record-production-planned-279481.html",
+    "lang": "en",
+    "labels": []
   }
 ]
