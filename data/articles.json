@@ -8877,5 +8877,63 @@
     "url": "https://www.autoevolution.com/news/toyota-s-rav4-shortage-will-end-in-2027-with-record-production-planned-279481.html",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-07",
+    "category": "bottleneck",
+    "title": "TSMC 웨이저자 회장 \"남는 웨이퍼 없다\"…ASML·AMAT·램리서치 장비 공급 부족 공개 지적",
+    "summary": "TSMC 웨이저자 회장은 12월 4일 미국 애리조나 공장 행사에서 고객에게 추가로 배정할 웨이퍼 생산능력이 없다며, 장비업체들이 충분한 장비를 공급하지 않아 증설이 막혀 있다고 말했다. 그는 ASML·어플라이드머티어리얼즈·램리서치 CEO를 직접 거명했으며, ASML은 이미 2028년까지 공급 부족을 인정한 상태다.",
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/tsmc-wei-tool-shortages-arizona-groundbreaking/",
+    "lang": "en",
+    "labels": [
+      "파운드리",
+      "장비"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "category": "bottleneck",
+    "title": "SEMI 첫 공급망 설문 \"부품업체 89% 수동부품 리드타임 늘어\"…PCB 납기도 전방위 지연",
+    "summary": "SEMI가 비볼트와 함께 처음 실시한 분기 공급망 설문에서 부품 공급사의 89%가 수동·주파수 부품 리드타임이 길어졌다고 답했고 85%는 주문잔고가 늘었다고 밝혔다. PCB 관련 질문에 답한 전자업체 전부가 전 분기보다 납기가 늘었다고 응답해, AI 서버 수요발 부품 병목이 확산되는 양상이다.",
+    "source": "Supply Chain Dive (SEMI 보도자료)",
+    "url": "https://www.supplychaindive.com/press-release/20261203-semi-launches-quarterly-pulse-survey-with-beebolt-inaugural-edition-flags/",
+    "lang": "en",
+    "labels": [
+      "부품",
+      "공급망"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "category": "tech",
+    "title": "궈밍치 \"구글, 2027년 브로드컴 설계 TPU 약 100만 개 감축…미디어텍으로 물량 이동\"",
+    "summary": "애널리스트 궈밍치는 구글이 2027년 출하 계획에서 브로드컴 설계 TPU 약 100만 개를 줄이고 미디어텍에 더 많은 물량을 맡긴다고 전했다. 양사는 확인하지 않았지만 브로드컴 주가는 당일 약 12% 하락했으며, 구글이 브로드컴·미디어텍·마벨로 맞춤형 칩 협력사를 다변화하는 흐름이 뚜렷해졌다.",
+    "source": "TheStreet",
+    "url": "https://www.thestreet.com/technology/google-2027-chip-plan-broadcom",
+    "lang": "en",
+    "labels": [
+      "ASIC"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "category": "service",
+    "title": "인도 애비뉴스AI, 중동 퀀텀마인즈와 9억 루피 규모 AI 거래분석 계약",
+    "summary": "인도 결제기업 애비뉴스AI가 UAE 퀀텀마인즈와 30개월간 AI 기반 거래 인텔리전스·스코어링·분석 및 관리형 서비스를 제공하는 9억 루피 규모 계약을 맺었다. 초기 적용 대상은 통신사 고객이며, 결제 사업 외 AI 매출원 확대로 평가되지만 대금 지급 조건 등은 공개되지 않았다.",
+    "source": "The Tribune",
+    "url": "https://www.tribuneindia.com/news/business/avenuesai-secures-inr-90-crore-international-ai-deal-driving-growth-beyond-payments",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-07",
+    "category": "other",
+    "title": "케냐 전국 우유 품귀 4개월째…가뭄·연료비에 소매가 50% 넘게 올라",
+    "summary": "케냐에서 8월부터 시작된 전국적 우유 공급 부족이 넉 달째 이어지면서 소매 가격이 절반 이상 뛰었다. 가뭄으로 인한 사료·원유 생산 감소와 연료비 상승이 원인으로 꼽히며, 중간 유통상과 소매점의 가격 인상이 부담을 키우고 있다.",
+    "source": "The Standard (케냐)",
+    "url": "https://www.standardmedia.co.ke/national/article/2001563564/milk-shortage-bites-nationwide-as-brokers-and-retailers-push-up-prices",
+    "lang": "en",
+    "labels": []
   }
 ]
