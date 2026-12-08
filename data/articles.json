@@ -8935,5 +8935,74 @@
     "url": "https://www.standardmedia.co.ke/national/article/2001563564/milk-shortage-bites-nationwide-as-brokers-and-retailers-push-up-prices",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-08",
+    "category": "bottleneck",
+    "title": "FC-BGA 이어 메모리 패키지 기판까지 공급 부족…판가 인상 본격화",
+    "summary": "AI 서버용 FC-BGA에서 시작된 기판 공급 부족이 메모리 패키지 기판으로 번지면서 가격 인상이 시작됐다. 삼성전자는 PC·서버용 DDR5 패키지 기판 가격을 15% 안팎 올린 것으로 전해졌고, SK하이닉스도 추가 인상 폭을 협의 중이며 대덕전자는 2차 인상을 추진하고 있다. ABF 기판 리드타임은 48~56주로 정상 수준(12주)을 크게 웃돌며, 신규 증설 물량은 2027년 말부터 본격 공급될 전망이다.",
+    "source": "한국경제TV",
+    "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612020026",
+    "lang": "ko",
+    "labels": [
+      "패키징",
+      "소재",
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "category": "bottleneck",
+    "title": "美 기소장 \"메가스피드 대리한 중국인 CEO, 엔비디아 AI 칩 중국으로 빼돌려\"",
+    "summary": "미국 법무부가 싱가포르 클라우드 업체 메가스피드를 대리해 활동한 중국인 최고경영자가 수출통제 대상인 엔비디아 AI 칩을 중국으로 우회 반출했다며 기소했다. 앞서 로이터가 보도한 메가스피드 관련 대규모 엔비디아 장비 거래 의혹이 형사 기소로 이어진 것으로, 첨단 AI 칩의 대중 수출통제 집행이 한층 강화되는 흐름이다.",
+    "source": "NBC News",
+    "url": "https://www.nbcnews.com/tech/tech-news/chinese-ceo-working-behalf-megaspeed-diverted-nvidia-ai-chips-china-us-rcna613516",
+    "lang": "en",
+    "labels": [
+      "규제",
+      "GPU물량"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "category": "bottleneck",
+    "title": "PJM 2029/30 용량경매 9일 개시…시장감시인 \"데이터센터 탓 상한가 낙찰 사실상 확실\"",
+    "summary": "미국 최대 전력망 PJM의 2029/2030년분 용량경매가 12월 9~15일 진행되고 결과는 22일 발표된다. 시장감시인은 이번 경매에 예측 데이터센터 부하 대부분이 반영돼 상한가 낙찰이 사실상 확실하며, 데이터센터 관련 비용이 전체 소비자에게 50억~100억 달러 전가될 것으로 추정해 경매 연기를 권고했다. 직전 2028/29년 경매도 상한가(MW·일당 325달러)에 낙찰됐지만 신뢰도 기준 대비 약 6.8GW가 부족했다.",
+    "source": "build.inc",
+    "url": "https://build.inc/insights/pjm-capacity-auction-dec-9-data-centers",
+    "lang": "en",
+    "labels": [
+      "전력"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "category": "service",
+    "title": "LG CNS, LG경영개발원과 2349억원 규모 AI 학습 인프라 공급계약",
+    "summary": "LG CNS가 LG경영개발원과 2349억원 규모의 AI 학습 인프라 공급계약을 체결했다고 7일 공시했다. LG AI연구원의 파운데이션 모델 학습을 지원하기 위한 것으로, 계약 기간은 2026년 11월부터 2029년 9월까지다.",
+    "source": "현대경제신문",
+    "url": "http://www.finomy.com/news/articleView.html?idxno=269129",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-08",
+    "category": "service",
+    "title": "차이 디스커버리, 길리어드와 AI 신약 설계 파트너십…연구 포트폴리오 전반에 적용",
+    "summary": "AI 신약개발 스타트업 차이 디스커버리가 길리어드 사이언스와 파트너십을 맺고 자사 AI 기반 분자 설계 플랫폼을 길리어드의 연구 포트폴리오 전반에 도입한다고 발표했다. 길리어드가 차이의 기술을 습식 실험으로 검증해 성과를 확인한 뒤 체결된 계약으로, 차이는 일라이 릴리·화이자에 이어 대형 제약사 고객을 늘렸다.",
+    "source": "BioSpace (보도자료)",
+    "url": "https://www.biospace.com/press-releases/chai-discovery-announces-partnership-with-gilead-to-bring-ai-enabled-drug-design-across-its-research-portfolio",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-08",
+    "category": "other",
+    "title": "美 국방부, 예산 공방서 '탄약 부족' 전면에…별도 탄약 예산 처리 압박",
+    "summary": "미 국방부가 그간 부인해온 탄약 재고 부족을 이례적으로 강조하며 의회에 탄약 전용 예산의 별도 처리를 압박하고 나섰다. 이란 전쟁 등으로 패트리엇 요격미사일과 정밀타격 미사일 재고가 크게 줄어든 가운데, 방산업계의 증산을 뒷받침할 자금 확보가 현안으로 떠올랐다.",
+    "source": "NBC News",
+    "url": "https://www.nbcnews.com/politics/national-security/shift-pentagon-stresses-us-munitions-shortage-funding-battle-rcna613254",
+    "lang": "en",
+    "labels": []
   }
 ]
