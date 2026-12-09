@@ -9004,5 +9004,74 @@
     "url": "https://www.nbcnews.com/politics/national-security/shift-pentagon-stresses-us-munitions-shortage-funding-battle-rcna613254",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-09",
+    "category": "bottleneck",
+    "title": "블룸버그 \"AI 수요 둔화 우려에 메모리 슈퍼사이클 균열\"…BNP, 수급 균형 시점 1년 앞당겨",
+    "summary": "블룸버그는 AI 투자 둔화 우려로 메모리 슈퍼사이클에 균열 조짐이 나타나고 있다고 보도했다. BNP파리바는 데이터센터 인허가 지연과 AI 서버의 HBM 탑재량 축소, 증설 효과를 근거로 D램·낸드 수급 균형 시점을 2028년 중반에서 내년 중반으로 앞당겼다. 반면 번스타인 등은 AI 수요가 여전히 견조해 가격 하락 속도는 완만할 것이라고 반박했다.",
+    "source": "SBS뉴스",
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884826",
+    "lang": "ko",
+    "labels": [
+      "메모리",
+      "HBM"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "category": "bottleneck",
+    "title": "FT \"AI 전력난에 데이터센터 자가발전 확산…지연 위험 분담이 과제\"",
+    "summary": "미국 데이터센터 개발업체들이 전력망 연결에 수년이 걸리자 부지 인근에 자체 발전설비를 짓는 방식으로 전환하고 있다고 파이낸셜타임스가 보도했다. 그러나 발전소 완공이 몇 달만 늦어져도 데이터센터가 가동되지 못하는 연쇄 위험이 생겨, 개발사·발전사·임차인 간 위험을 누가 떠안을지가 새로운 쟁점으로 떠올랐다.",
+    "source": "미주중앙일보(FT 인용)",
+    "url": "https://www.koreadaily.com/article/20261208175527489",
+    "lang": "ko",
+    "labels": [
+      "전력",
+      "전력망"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "category": "tech",
+    "title": "英 정부, 프랙타일·올릭스·루마이에 1억4,680만 파운드 AI 칩 구매 약정…GPU 대안 육성",
+    "summary": "영국 정부가 사전구매약정(AMC) 방식으로 자국 AI 칩 스타트업 프랙타일, 올릭스, 광컴퓨팅 기업 루마이로부터 총 1억4,680만 파운드 규모의 AI 하드웨어를 구매하기로 했다. 구매 장비는 7억5천만 파운드 규모의 국가 AI 연구자원(AIRR) 슈퍼컴퓨터에 투입되며, 프랙타일과 올릭스의 양산 칩은 2027년 첫 출하가 예정돼 있다.",
+    "source": "Resultsense",
+    "url": "https://www.resultsense.com/news/2026-12-07-uk-146m-ai-chips-fractile-olix-lumai/",
+    "lang": "en",
+    "labels": [
+      "ASIC",
+      "GPU물량"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "category": "service",
+    "title": "에이디테크놀로지, 2,080만 달러 규모 AI 가속기용 ASIC 개발 계약 체결",
+    "summary": "디자인하우스 에이디테크놀로지가 약 273억6천만원(2,080만 달러) 규모의 주문형 반도체(ASIC) 개발 단일판매·공급계약을 12월 8일 체결했다고 공시했다. 계약 기간은 2028년 말까지이며 선급금 조건이 포함돼, AI 가속기 설계 수요가 디자인하우스 매출로 이어지고 있음을 보여준다.",
+    "source": "스페셜타임스",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496273",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-09",
+    "category": "service",
+    "title": "세일즈포스, AI 에이전트 계약 가격 불확실성에 일부 거래 지연·축소",
+    "summary": "세일즈포스의 AI 에이전트 판매 계약 일부가 가격 체계 불확실성 탓에 지연되고 있으며, 한 산업계 고객은 계약 규모를 700만 달러에서 300만 달러로 줄인 것으로 전해졌다. 회계연도 3분기 매출은 116억 달러로 13% 늘었지만, 기업용 AI 에이전트 수익화 속도에 대한 시장의 의구심을 드러낸 사례다.",
+    "source": "Crypto Briefing",
+    "url": "https://cryptobriefing.com/salesforce-stalled-contracts-ai-pricing/",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-09",
+    "category": "other",
+    "title": "美 EIA, 2026년 원유 공급난 전망 추가 하향…중동 유조선 출항은 여전히 전쟁 전 절반 수준",
+    "summary": "미국 에너지정보청(EIA)은 12월 단기에너지전망에서 2026년 원유 공급 부족 전망을 추가로 낮췄지만, 공급 차질 위험과 우회 항로 장기화로 재고 증가가 유가에 미치는 효과는 제한적일 것이라고 밝혔다. 중동 지역 유조선 공격과 선적 감소로 12월 유조선 출항량은 여전히 전쟁 이전보다 크게 낮은 수준이다.",
+    "source": "Rigzone",
+    "url": "https://www.rigzone.com/news/eia_further_reduces_2026_oil_crunch_forecast-09-dec-2026-185269-article/",
+    "lang": "en",
+    "labels": []
   }
 ]
