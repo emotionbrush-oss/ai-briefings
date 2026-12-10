@@ -9073,5 +9073,52 @@
     "url": "https://www.rigzone.com/news/eia_further_reduces_2026_oil_crunch_forecast-09-dec-2026-185269-article/",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-10",
+    "category": "bottleneck",
+    "title": "엔스케일, 앤트로픽용 450억 달러 웨스트버지니아 데이터센터 공사 일시 중단…자금 조달 난항에 네오클라우드주 하락",
+    "summary": "영국 네오클라우드 엔스케일이 앤트로픽 컴퓨팅 계약과 연계된 웨스트버지니아 '모나크 컴퓨트 캠퍼스' 공사를 단계적으로 축소한다고 밝혔다. 회사는 자금 조달이 마무리되는 2027년 1분기 공사 재개를 기대하고 있으며, 소식이 전해지자 코어위브·네비우스·아이렌 등 네오클라우드 주가가 동반 하락했다. 같은 날 공개된 엔비디아 10-Q에는 '네오클라우드 파트너들이 자본 조달 지연과 부지·전력 확보 어려움을 겪고 있다'는 위험 문구가 새로 추가됐다.",
+    "source": "Proactive Investors",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103338/nscale-pauses-anthropic-data-center-build-hitting-neocloud-stocks-1103338.html",
+    "lang": "en",
+    "labels": [
+      "부채",
+      "부지",
+      "전력"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "category": "bottleneck",
+    "title": "FT \"동남아 막히자 中 AI칩 밀수 경로 유럽으로\"…영국·독일·덴마크서 엔비디아 칩 구매 후 홍콩 경유",
+    "summary": "파이낸셜타임스 보도에 따르면 미국이 동남아 중개상 단속을 강화하고 엔비디아가 동남아행 서버 출하를 중단하자, 중국 구매자들이 영국·프랑스·독일·덴마크에서 엔비디아 칩을 사들여 홍콩을 거쳐 본토로 들여오고 있다. 다만 유럽 경로는 주로 개별 그래픽카드 단위라 물량이 적고 신뢰성도 낮아, 중국 내 AI GPU 부족이 AI 개발을 늦출 수 있다는 우려가 나온다.",
+    "source": "코리아중앙데일리",
+    "url": "https://www.koreajoongangdaily.com/world/chinese-ai-chip-smugglers-reportedly-shift-routes-to-europe/13012937",
+    "lang": "en",
+    "labels": [
+      "규제",
+      "GPU물량"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "category": "service",
+    "title": "애브비, AI 단백질 설계 기업 레이턴트 랩스와 신약 설계 전략적 파트너십",
+    "summary": "애브비가 AI 기반 드노보(de novo) 분자 설계 기업 레이턴트 랩스와 면역·신경과학·종양 분야 치료제 설계를 위한 전략적 파트너십을 발표했다. 레이턴트 랩스는 자사 AI 분자 설계 기술을 애브비 전용 버전으로 별도 구축해 제공하며, 빅파마의 AI 신약설계 도입 계약이 이달 들어 잇따르고 있다.",
+    "source": "AbbVie",
+    "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-10",
+    "category": "other",
+    "title": "캐나다 오타와, 수돗물 불소 첨가제 품귀로 불소화 중단 위기…이르면 16일부터",
+    "summary": "오타와시 메모에 따르면 수돗물 불소화에 쓰는 육불화규산(hydrofluorosilicic acid)이 '지역 불안정 국가의 공급망 문제'로 부족해, 새 물량을 확보하지 못하면 르미외섬 정수장은 12월 16일경, 브리태니아 정수장은 24일까지 불소 첨가가 중단된다. 해밀턴시도 같은 이유로 중단을 예고했으며 미국 지자체들은 이란 전쟁을 원인으로 지목하고 있어, 시는 다수 공급업체 상시계약 방식으로 조달을 전환하는 방안을 검토 중이다.",
+    "source": "CTV News",
+    "url": "https://www.ctvnews.ca/ottawa/article/city-of-ottawa-facing-supply-shortage-of-fluoride-for-drinking-water/",
+    "lang": "en",
+    "labels": []
   }
 ]
