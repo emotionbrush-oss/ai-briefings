@@ -9120,5 +9120,87 @@
     "url": "https://www.ctvnews.ca/ottawa/article/city-of-ottawa-facing-supply-shortage-of-fluoride-for-drinking-water/",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-11",
+    "category": "bottleneck",
+    "title": "디지타임스 \"美 대중 반도체 장비 규제 강화 시 메모리 공급난 2028년까지 장기화\"",
+    "summary": "미국이 추진 중인 대중국 반도체 제조장비 수출 제한이 현실화되면 CXMT·YMTC 등 중국 메모리 업체의 증설 속도가 2028년까지 둔화될 수 있다는 분석이 나왔다. 중국발 D램·낸드 공급 증가가 시장 예상에 못 미치면 AI 수요로 이미 빡빡한 메모리 수급이 더 오래 이어질 수 있다는 지적이다.",
+    "source": "DigiTimes",
+    "url": "https://digitimes.com/news/a20261211VL209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html",
+    "lang": "en",
+    "labels": [
+      "메모리",
+      "장비",
+      "규제"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "category": "bottleneck",
+    "title": "ERCOT 보고서 \"텍사스 전력망 접속 대기 데이터센터 3분의 2는 고객 없어\"",
+    "summary": "텍사스 전력망 운영기관 ERCOT의 보고서에 따르면 전력망 접속을 신청한 데이터센터·암호화폐 채굴 시설 429곳 중 286곳이 실제 최종 수요처를 확보하지 못한 상태였다. 투기성 신청이 접속 대기열을 메우면서 실제 수요 규모와 AI 인프라 구축 속도에 대한 불확실성이 커지고 있다.",
+    "source": "Bloomberg",
+    "url": "https://bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers",
+    "lang": "en",
+    "labels": [
+      "전력망",
+      "부지"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "category": "tech",
+    "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 145억 달러에 인수…역대 최대 M&A",
+    "summary": "삼성전자가 이사회에서 칠러·공랭·액체냉각 제품군을 갖춘 미국 데이터센터 냉각 전문기업 모덱서스 지분 100%를 약 19조원에 전액 현금 인수하기로 승인했다. 앞서 인수한 유럽 플랙트와 결합해 AI 데이터센터 냉각 시장을 공략하며, 거래는 규제 승인을 거쳐 2027년 중반 완료될 예정이다.",
+    "source": "머니투데이방송(MTN)",
+    "url": "https://news.mtn.co.kr/article/2026120910554232706",
+    "lang": "ko",
+    "labels": [
+      "냉각"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "category": "tech",
+    "title": "브로드컴, AI 반도체 매출 245% 급증…맞춤형 XPU가 AI 매출의 75% 차지",
+    "summary": "브로드컴의 회계연도 4분기 매출이 354억 달러로 97% 늘었고, AI 반도체 매출은 223억 달러로 245% 증가했으며 이 중 약 75%가 고객 맞춤형 가속기(XPU)에서 나왔다. 회사는 2027 회계연도 AI 매출 전망을 1,250억 달러로 올렸고, 혹 탄 CEO는 대형 모델 개발사들의 수요가 여전히 공급 능력을 웃돈다고 밝혔다.",
+    "source": "Zacks",
+    "url": "https://www.zacks.com/stock/news/3043972/broadcom-q4-earnings-beat-on-ai-chip-and-software-strength",
+    "lang": "en",
+    "labels": [
+      "ASIC",
+      "GPU물량"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "category": "service",
+    "title": "에이직랜드, 디노티시아와 218억원 규모 AI 반도체 개발 계약…한 달 새 357억원 수주",
+    "summary": "디자인솔루션 기업 에이직랜드가 디노티시아와 약 1,650만 달러(218억원) 규모의 AI 인프라용 고성능 반도체 개발 계약을 맺었다고 공시했다. 계약 기간은 2028년 12월까지이며, 지난달 메모리 컨트롤러 양산 계약을 포함해 최근 한 달간 수주액이 약 357억원에 달한다.",
+    "source": "뉴스핌",
+    "url": "https://www.newspim.com/news/view/20261210000815",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-11",
+    "category": "other",
+    "title": "롯데칠성 '캡틴큐' 재출시 흥행에 11년 만의 품귀…수입 럼 원액 바닥",
+    "summary": "롯데칠성음료가 재출시한 캡틴큐가 인기를 끌며 품귀 현상을 빚고 있지만, 초도 생산에 쓴 수입 럼 원액이 모두 소진돼 추가 공급 일정이 정해지지 않았다. 원액 수입 리드타임 탓에 수요에 맞춘 증산이 어려워 판매 기회를 놓치고 있다는 평가다.",
+    "source": "뉴스핌",
+    "url": "https://www.newspim.com/news/view/20261210000414",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-11",
+    "category": "other",
+    "title": "英 건설업 인력 부족 응답 16.1%…5월 이후 최고치",
+    "summary": "영국 통계청(ONS) 조사에서 11월 말 기준 인력 부족을 겪는다고 답한 건설업체 비중이 16.1%로 5월 이후 가장 높았다. 숙련 인력 확보난이 이어지며 주택·인프라 공사 일정에 부담이 커지고 있다.",
+    "source": "Build News",
+    "url": "https://buildnews.co.uk/construction-worker-shortages-rise-to-highest-level-since-may",
+    "lang": "en",
+    "labels": []
   }
 ]
