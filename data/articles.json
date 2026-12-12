@@ -9202,5 +9202,77 @@
     "url": "https://buildnews.co.uk/construction-worker-shortages-rise-to-highest-level-since-may",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-12",
+    "category": "bottleneck",
+    "title": "엔비디아 분기보고서 \"네오클라우드 자금 조달 난항\"…AI 클라우드 파트너 보증 최대 95억 달러 첫 공개",
+    "summary": "엔비디아가 12월 9일 늦게 제출한 분기보고서(10-Q)에서 AI 클라우드 파트너와 전력 개발사의 데이터센터 구축을 돕기 위해 제공한 보증 내역을 처음으로 항목별로 공개했다. 2028회계연도부터 시작되는 약 320억 달러 규모 네오클라우드 서비스 약정은 자금 조달과 용량 인도가 이뤄져야 발효되며, 위험 요인 항목은 3개에서 11개로 늘어 네오클라우드의 자본 조달 어려움을 명시했다.",
+    "source": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/10/nvidias-10-q-shows-up-to-9-5-billion-of-guarantees-for-its-ai-cloud-partners/",
+    "lang": "en",
+    "labels": [
+      "부채",
+      "GPU물량"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "category": "bottleneck",
+    "title": "AI 데이터센터가 메모리 쓸어가자 자동차 업계 '제2 칩 대란' 우려…스바루 美 공장 가동 중단",
+    "summary": "WSJ 보도에 따르면 데이터센터가 정상 시세의 최대 10배를 지불하며 메모리 칩을 확보하면서 완성차 업체의 부품 조달이 갈수록 어려워지고 있다. 스바루 인디애나 공장은 칩 재고 부족으로 10~11월 합계 사흘간 생산을 멈췄고, 포드·혼다 등은 올해 부품 확보에 수억 달러를 쏟고 있다. 업계는 내년까지 신차 1대당 평균 약 300달러의 원가 상승을 예상한다.",
+    "source": "Tiger Brokers (WSJ 인용)",
+    "url": "https://www.itiger.com/news/1174060957",
+    "lang": "en",
+    "labels": [
+      "메모리",
+      "공급망"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "category": "tech",
+    "title": "광연산 AI 칩 스타트업 세레스, 6,500만 달러 유치하며 공개…\"70W로 추론, 전력 효율 최대 100배\"",
+    "summary": "미국 버클리의 스타트업 세레스(옛 옵티코어)가 세쿼이아·마이크론 등으로부터 6,500만 달러를 유치하며 스텔스 모드를 벗어났다. 빛으로 행렬 연산을 수행하는 256×256 광학 행렬 프로세서를 구현했고 표준 CMOS 라인에서 생산 가능하다고 밝혔다. 칩 전력은 약 70W 수준으로, AI 데이터센터의 전력·성능 병목 완화를 목표로 하지만 효율 주장은 실제 워크로드 검증이 남아 있다.",
+    "source": "PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/ceres-emerges-from-stealth-with-65-million-to-break-the-power-consumption-and-performance-bottleneck-in-ai-data-centers-302960099.html",
+    "lang": "en",
+    "labels": [
+      "NPU",
+      "저전력"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "category": "tech",
+    "title": "파네시아, 美 OSS와 'CXL 퓨전 스위치 트레이' 공동 개발…AI 데이터센터 메모리 패브릭 겨냥",
+    "summary": "파네시아가 미국 고속 인터커넥트 시스템 업체 원스톱시스템즈(OSS)와 PCIe 6.4·CXL 3.2 퓨전 스위치 칩을 탑재한 스위치 트레이를 공동 개발한다고 밝혔다. 파네시아가 스위치 칩을, OSS가 시스템 설계·제조를 맡아 GPU부터 CXL 메모리까지 랙 단위 대규모 패브릭으로 묶는 것이 목표다. 파네시아는 이미 해당 칩의 실리콘을 확보했다고 설명했다.",
+    "source": "와우테일",
+    "url": "https://wowtale.net/2026/12/10/269406/",
+    "lang": "ko",
+    "labels": [
+      "CXL",
+      "인터커넥트"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "category": "service",
+    "title": "룬드벡, 컨버지 바이오 AI 플랫폼 도입…항체 후보물질 최적화 파트너십",
+    "summary": "덴마크 제약사 룬드벡이 이스라엘 AI 신약개발 기업 컨버지 바이오와 파트너십을 맺고 바이오의약품 발굴 파이프라인 전반에 컨버지의 AI 플랫폼을 적용하기로 했다. 항체 후보물질의 결합력과 개발 적합성 등 리드 최적화 단계에 초점을 맞춘다.",
+    "source": "PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/converge-bio-and-lundbeck-partner-to-accelerate-antibody-discovery-with-ai-302962999.html",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-12",
+    "category": "other",
+    "title": "코트디부아르 코코아 항구 반입량 급감…엘니뇨 가뭄에 수출업체 계약 불이행 위험",
+    "summary": "11월 아비장·산페드로 항구에 반입된 코코아는 21만5천 톤으로 업계 예상치 30만~35만 톤을 크게 밑돌았다. 더 많은 수확을 전제로 선물 계약을 맺은 수출업체들이 물량 확보에 어려움을 겪으며 디폴트 위험이 거론되고, 실제 매입가는 공식 농가가격(kg당 1,300CFA프랑)보다 높은 약 1,500CFA프랑까지 올랐다.",
+    "source": "BusinessDay (Reuters)",
+    "url": "https://businessday.co.za/world/africa/2026-12-09-ivory-coast-cocoa-arrivals-slump-on-el-nino-drought-raising-risk-of-contract-defaults",
+    "lang": "en",
+    "labels": []
   }
 ]
