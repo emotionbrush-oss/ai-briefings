@@ -9274,5 +9274,54 @@
     "url": "https://businessday.co.za/world/africa/2026-12-09-ivory-coast-cocoa-arrivals-slump-on-el-nino-drought-raising-risk-of-contract-defaults",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-13",
+    "category": "bottleneck",
+    "title": "카네기 국제평화재단 \"변압기 부족이 '전기의 시대' 위협…2030년까지 공급 적자 지속\"",
+    "summary": "카네기 국제평화재단은 보고서에서 신규 생산능력이 늘고 있지만 대형 변압기 공급 부족은 2030년까지 이어질 가능성이 높다고 분석했다. 장비 부족 탓에 올해 계획된 일부 데이터센터가 지연되거나 취소될 수 있다고 지적하며, 관세 개편을 비롯한 7가지 정책 대응을 제안했다.",
+    "source": "Carnegie Endowment",
+    "url": "https://carnegieendowment.org/research/2026/12/transformer-shortage-demand-electricity-power-renewable",
+    "lang": "en",
+    "labels": [
+      "변압기",
+      "전력망"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "category": "tech",
+    "title": "매니코어소프트, 퓨리오사AI NPU 16장 탑재 액체냉각 서버 'dg5R' 공개",
+    "summary": "매니코어소프트가 AICA AI 반도체 검증센터에 퓨리오사AI의 NPU '레니게이드(RNGD)' 16장을 탑재한 액체냉각 서버 'dg5R'을 전시했다. RNGD 카드에 최적화된 콜드플레이트를 직접 설계·제작해 냉각수가 칩 열을 직접 식히도록 한 것이 특징으로, 국산 NPU의 고밀도 데이터센터 적용을 겨냥했다.",
+    "source": "디일렉",
+    "url": "https://www.thelec.kr/news/articleView.html?idxno=66592",
+    "lang": "ko",
+    "labels": [
+      "냉각",
+      "NPU"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "category": "tech",
+    "title": "딥엑스, CES 2027서 2나노 차세대 AI 칩 공개…GPU 로봇 SW를 NPU로 전환하는 'DX-뉴턴'도 첫선",
+    "summary": "딥엑스가 내년 1월 CES 2027에서 2nm 공정 기반 차세대 AI 반도체와 글로벌 상용화 성과를 선보인다고 밝혔다. GPU로 개발한 로봇 소프트웨어를 NPU 양산 제품으로 옮기는 'DX-뉴턴'을 처음 공개하고 GPU 대비 전력·발열 비교 시연도 진행할 예정이다.",
+    "source": "ZDNet Korea",
+    "url": "https://zdnet.co.kr/view/?no=20261210093204",
+    "lang": "ko",
+    "labels": [
+      "NPU",
+      "저전력"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "category": "service",
+    "title": "태성, 심텍 AI 서버용 SOCAMM 증설에 46억원 규모 동도금장비 공급계약",
+    "summary": "코스닥 상장사 태성이 심텍의 AI 서버용 SOCAMM 기판 증설 프로젝트에 46억원 규모의 Via Fill 동도금장비를 공급하는 계약을 체결했다. AI 서버·데이터센터 투자 확대로 고다층 PCB와 고사양 패키지기판 수요가 빠르게 늘면서 장비 수주로 이어지고 있다.",
+    "source": "아시아경제",
+    "url": "https://view.asiae.co.kr/article/2026121117053884801",
+    "lang": "ko",
+    "labels": []
   }
 ]
