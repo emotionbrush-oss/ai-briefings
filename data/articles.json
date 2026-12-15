@@ -9382,5 +9382,74 @@
     "url": "https://bicycleretailer.com/industry-news/2026/12/09/most-industry-brands-not-overly-concerned-about-printed-circuit-board",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-15",
+    "category": "bottleneck",
+    "title": "GPU에 ASIC 수요까지 겹쳐…AI 반도체 핵심 FC-BGA 기판 공급난 2028년 이후까지 지속 전망",
+    "summary": "엔비디아 GPU에 구글·아마존 등 빅테크의 자체 ASIC 수요가 더해지며 AI 칩용 FC-BGA 기판 수급이 빠듯해지고 있다. 이비덴은 ASIC용 FC-BGA 수요가 2030년 올해의 5.4배까지 늘 것으로 내다봤고, 삼성전기는 세종·베트남 증설에 나섰지만 신규 라인 투자부터 완전 가동까지 약 3년이 걸려 다올투자증권은 2028년 이후에도 공급 부족이 이어질 것으로 분석했다.",
+    "source": "머니투데이",
+    "url": "https://www.mt.co.kr/article/2026121316252368347",
+    "lang": "ko",
+    "labels": [
+      "패키징",
+      "소재",
+      "ASIC"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "category": "bottleneck",
+    "title": "씨게이트 \"2027년 니어라인 HDD 생산분 완판…가격 계속 올려도 수요 상한 안 보여\"",
+    "summary": "씨게이트 CFO는 12월 바클레이스 기술 콘퍼런스에서 AI 데이터 저장 수요로 2027년 니어라인 HDD 생산 물량이 가격·물량·납기까지 모두 확정됐다고 밝혔다. 회사는 가격을 계속 인상하며 수요 상한을 시험하고 있지만 아직 한계에 닿지 않았다고 했으며, 장기 공급 부족 속에 매출총이익률은 약 20%에서 60% 수준으로 뛰었다.",
+    "source": "iXBT.games",
+    "url": "https://ixbt.games/en/news/2026/12/13/hdd-prices-will-continue-to-rise-seagate-sees-no-limit-yet.amp.html",
+    "lang": "en",
+    "labels": [
+      "저장장치"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "category": "tech",
+    "title": "상하이전기, AI 데이터센터용 반도체 변압기(SST) 개발…효율 98.5% 이상, 시제품 공개 예정",
+    "summary": "중국 상하이전기 송배전그룹이 AI 데이터센터 전용 반도체 변압기(SST)를 개발 중이며 조만간 시제품을 공개할 계획이다. 회사는 종합 효율 98.5% 이상을 내세우고 있으며, 대형 변압기 납기가 수년으로 늘어난 상황에서 전력 변환 단계를 줄여 데이터센터 전력 공급 병목을 완화할 대안으로 주목된다.",
+    "source": "Unite.AI",
+    "url": "https://www.unite.ai/ai-data-center-transformer-prototype-takes-shape-at-shanghai-electric/",
+    "lang": "en",
+    "labels": [
+      "변압기",
+      "전력"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "category": "service",
+    "title": "엑사스케일 랩스, AI 추론 기업 플럭시온과 5,900만 달러 규모 GPU 컴퓨팅 계약…연매출의 약 4배",
+    "summary": "엑사스케일 랩스 홀딩스는 미국 마운틴뷰의 AI 추론 기업 플럭시온과 3년 기간의 GPU 컴퓨팅 공급 계약 2건(96 GPU 약 1,300만 달러, 320 GPU 약 4,600만 달러)을 체결했다고 SEC 8-K로 공시했다. 합산 계약가치 약 5,900만 달러는 회사의 2026회계연도 매출 1,480만 달러의 약 4배로, 추론용 컴퓨팅 수요가 중소 클라우드 사업자 매출로 이어지는 사례다.",
+    "source": "SEC (Exascale Labs 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0002109869/000118518526005997/exascaleex99-1.htm",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-15",
+    "category": "other",
+    "title": "주요 밀 생산국 파키스탄, 밀가루 가격 1년 새 53% 급등…수입 확대에도 공급난 지속",
+    "summary": "파키스탄 통계국에 따르면 12월 초 20kg 밀가루 평균 가격이 3,271루피로 1년 전보다 약 53% 올랐고, 밀 가격도 5월 대비 약 67% 상승했다. 수확량이 늘었는데도 수요를 밑돌아 170만~300만 톤의 공급 부족이 추정되며, 정부가 수입 한도를 250만 톤으로 늘렸지만 소매 밀가루 가격은 여전히 높은 상태다.",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-15",
+    "category": "other",
+    "title": "항공엔진용 초합금 용해설비 부족에 고객사 장기공급 '줄서기'…카펜터 테크놀로지 수주 급증",
+    "summary": "항공 엔진에 쓰이는 니켈 기반 초합금을 녹이는 설비가 업계 전반에서 부족해지면서 고객사들이 카펜터 테크놀로지와 장기공급계약을 서두르고 있다. 카펜터는 약 4억 달러를 들여 용해 설비를 증설하고 있지만, 증설분이 전체 수급 격차의 일부에 불과해 공급 불균형이 쉽게 해소되기 어렵다는 분석이다.",
+    "source": "서플",
+    "url": "https://supple.kr/news/cmxl12arqnlhzvrxhrvdjqyb0",
+    "lang": "ko",
+    "labels": []
   }
 ]
