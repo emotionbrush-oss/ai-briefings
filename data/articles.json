@@ -9530,5 +9530,95 @@
     "url": "https://mx.ibtimes.com/european-power-prices-legal-caps-5749",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-17",
+    "category": "bottleneck",
+    "title": "마이크론, 매출 4배 급증한 사상 최대 분기 실적…\"메모리 공급 제약 여전\"",
+    "summary": "마이크론이 2027 회계연도 1분기에 전년 동기(136억4천만 달러) 대비 4배 이상 늘어난 매출로 시장 예상을 웃도는 실적을 발표했다. 산제이 메로트라 CEO는 메모리 공급이 여전히 제약된 상태라고 밝혔으며, 회사는 2분기 매출 가이던스를 1분기 실적보다 더 높게 제시했다.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "lang": "en",
+    "labels": [
+      "메모리",
+      "HBM"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "bottleneck",
+    "title": "옴디아 \"범용 D램 가격 2028년부터 하락 전환\"…공급 증가율 23%로 가속 전망",
+    "summary": "옴디아는 서울 포럼에서 2026년 322%, 2027년 30% 오른 범용 D램 가격이 2028년 12%, 2029년 30% 하락할 것으로 전망했다. D램 생산 증가율이 2027년 22%에서 2028년 23%, 2029년 27%로 빨라지고 AI 인프라 투자도 둔화될 것이라는 근거다. 다만 SK하이닉스는 공급 부족이 2030년까지, 삼성전자는 2028년까지 이어질 것으로 보는 등 시각차가 크다.",
+    "source": "The Star (Reuters)",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/15/memory-chip-prices-set-to-slide-from-2028-as-supply-outpaces-demand",
+    "lang": "en",
+    "labels": [
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "bottleneck",
+    "title": "로이터 \"中 기업, 동남아 막히자 한국·폴란드 경유 엔비디아 칩 밀반입 경로 개척\"",
+    "summary": "로이터는 미국이 동남아 데이터센터를 엔비디아 칩 우회 유출 경로로 지목하고 규제를 강화하자 중국 기업들이 한국과 폴란드 등 동유럽을 거치는 새 경로를 가동하고 있다고 보도했다. 텐센트·알리바바는 미국 내 데이터센터 연산 자원 임대도 검토했으며, 올해 말 중국 AI 연산 능력에서 밀반입 칩 비중이 38%에 이를 것이란 추정도 나왔다.",
+    "source": "헤럴드경제",
+    "url": "https://biz.heraldcorp.com/article/10973360",
+    "lang": "ko",
+    "labels": [
+      "GPU물량",
+      "규제"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "bottleneck",
+    "title": "美 루이지애나 규제당국, 메타 5GW 하이페리온 데이터센터용 가스발전소 7기 승인",
+    "summary": "루이지애나 규제당국이 엔터지 루이지애나가 메타의 하이페리온 AI 캠퍼스에 전력을 공급하기 위해 짓는 천연가스 발전소 7기를 승인했다. 합산 용량은 약 5.2GW, 건설비는 약 150억 달러로 추산되며, 대형 AI 데이터센터가 전용 발전 설비를 통째로 확보하는 흐름을 보여준다.",
+    "source": "DCD",
+    "url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+    "lang": "en",
+    "labels": [
+      "전력"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "category": "service",
+    "title": "블레이즈, 4분기 엣지 AI 가속기 'X600M' 2만 개 출하…자율시스템 고객 1곳에 공급",
+    "summary": "AI 칩 기업 블레이즈가 2026년 4분기 중 M.2 폼팩터 AI 가속기 '익스플로러 X600M' 2만 개를 중국 외 자율시스템 고객 한 곳에 인도했다고 밝혔다. 엣지 AI 추론 칩이 실제 대량 출하와 매출로 이어지고 있음을 보여주는 사례다.",
+    "source": "GlobeNewswire (Blaize 보도자료)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422521/0/en/blaize-delivers-20-000-xplorer-x600m-accelerators-in-the-fourth-quarter-of-2026.html",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-17",
+    "category": "service",
+    "title": "어질리티 로보틱스, 휴머노이드 상용 확대…GXO 배치 확대·AGCO와 상업 계약",
+    "summary": "휴머노이드 로봇 기업 어질리티 로보틱스가 물류기업 GXO와의 배치 약정을 확대하고 농기계 업체 AGCO와 상업 계약을 맺는 등 피지컬 AI 사업이 성장하고 있다고 밝혔다. 보안 드론 업체 아실론과의 협력도 함께 공개했다.",
+    "source": "Yahoo Finance (Agility Robotics 보도자료)",
+    "url": "https://finance.yahoo.com/technology/ai/articles/agility-robotics-highlights-growing-commercial-210500694.html",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-17",
+    "category": "other",
+    "title": "中 수출통제에 텅스텐·인듐·게르마늄 등 희귀금속 가격 상승…단기 증산 어려워",
+    "summary": "중국의 수출통제와 공급 부족, 첨단산업 수요 증가가 겹치며 텅스텐·인듐·게르마늄 등 산업용 희귀금속 가격이 오르고 있다. 인듐·게르마늄은 아연 제련 부산물이라 단기간 공급 확대가 어렵고 중국 의존도도 높아 광통신·로봇 등 수요 산업의 원료 조달 차질이 우려된다.",
+    "source": "인사이트코리아",
+    "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261555",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-17",
+    "category": "other",
+    "title": "美 병원 소독용 CHG 물티슈 품귀…스트라이커·메드라인 생산 중단에 내년 3월까지 주문 적체",
+    "summary": "미국 병원에서 감염 예방에 쓰는 2% 클로르헥시딘(CHG) 소독 물티슈가 품귀를 빚고 있다. 메드라인은 FDA 점검 지적으로 일리노이 공장 생산을 멈췄고, 스트라이커는 리콜 후 11월부터 출하를 중단해 주문 적체가 2027년 3월 말까지 이어질 전망이다.",
+    "source": "Becker's Hospital Review",
+    "url": "https://www.beckershospitalreview.com/supply-chain/antiseptic-wipe-shortage-hits-us-hospitals-as-2-top-suppliers-pause-production/",
+    "lang": "en",
+    "labels": []
   }
 ]
