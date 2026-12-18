@@ -9620,5 +9620,96 @@
     "url": "https://www.beckershospitalreview.com/supply-chain/antiseptic-wipe-shortage-hits-us-hospitals-as-2-top-suppliers-pause-production/",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-18",
+    "category": "bottleneck",
+    "title": "美 최대 전력망 PJM \"내년 여름 순환정전 막으려면 데이터센터 전력 차단 불가피할 수도\"",
+    "summary": "미국 최대 전력망 운영사 PJM이 내년 여름 폭염 시 워싱턴DC 일대 메릴랜드·북버지니아 가정에 순환정전이 닥치지 않도록 데이터센터 전력을 먼저 끊어야 할 수 있다고 경고했다. 그동안 노후 발전소 폐쇄 연기 명령과 대형 전력 수요처 비상 차단 권한 등 임시방편으로 버텨왔지만, 데이터센터 수요 급증을 공급이 따라가지 못하고 있다는 분석이다.",
+    "source": "AP (KTAR 게재)",
+    "url": "https://ktar.com/national-news/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer-grid-agency-says",
+    "lang": "en",
+    "labels": [
+      "전력",
+      "전력망"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "category": "bottleneck",
+    "title": "HBM 만들수록 귀해지는 D램…마이크론 CEO \"2027~2028년 수급 올해보다 더 빠듯\"",
+    "summary": "마이크론 CEO가 실적 발표에서 2027년과 2028년 D램 수급이 올해보다 더 빠듯해질 것이라고 밝혔다. 트렌드포스는 메모리 3사 D램 웨이퍼 투입량 중 HBM 비중이 올해 말 22%에서 내년 말 30%로 높아질 것으로 분석해, 삼성·SK하이닉스의 증설에도 범용 D램 공급난이 이어질 전망이다.",
+    "source": "아주경제",
+    "url": "https://www.ajunews.com/view/20261218145804119",
+    "lang": "ko",
+    "labels": [
+      "메모리",
+      "HBM"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "category": "tech",
+    "title": "中 하이곤, 2,900억 트랜지스터 AI 가속기 'DCU-4G' 공개…192칩 슈퍼노드도 함께",
+    "summary": "중국 하이곤이 베이징 HAIC 2026에서 2,900억 개 트랜지스터와 288GB 메모리를 탑재한 AI 가속기 DCU-4G(S4000)를 공개했다. 엔비디아 B300 대비 연산 성능 약 60% 수준이라고 주장하지만 칩당 최대 소비전력이 3,000W에 달하며, 수가온은 이 칩 192개를 한 캐비닛에 묶는 슈퍼노드 'scaleX192'를 함께 내놨다. 현재는 고객 샘플링 단계로 양산 매출은 아직 없다.",
+    "source": "South China Morning Post",
+    "url": "https://scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia",
+    "lang": "en",
+    "labels": [
+      "GPU물량",
+      "인터커넥트"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "category": "tech",
+    "title": "싱가포르 퀘타플로우, 온프레미스용 액침냉각 AI 시스템 CES 2027서 공개 예정",
+    "summary": "싱가포르 기업 퀘타플로우가 기업 사내에서 AI 워크로드를 돌릴 수 있도록 설계한 액침냉각 AI 시스템 'VasEdge'와 'VasBox'를 CES 2027에서 선보인다고 밝혔다. 별도의 대형 데이터센터 냉각 인프라 없이 고밀도 AI 서버를 운용하려는 수요를 겨냥했다.",
+    "source": "PR Newswire",
+    "url": "https://www.prnewswire.com/news-releases/quettaflow-to-showcase-immersion-cooled-ai-systems-for-on-premises-deployment-at-ces-2027-302967616.html",
+    "lang": "en",
+    "labels": [
+      "냉각"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "category": "service",
+    "title": "과기정통부, 국산 NPU로 공공 CCTV 1만7600여대 AI 전환…리벨리온·딥엑스·모빌린트 칩 탑재",
+    "summary": "과학기술정보통신부와 NIA가 17일 성과보고회를 열고 리벨리온·딥엑스·모빌린트의 국산 NPU를 활용해 공공 CCTV 1만7600여대를 AI 기반으로 전환한 사업 성과를 발표했다. 경상남도는 산불·홍수 등 재난 탐지, 울산은 산업단지 안전, 한국도로공사는 고속도로 돌발상황 탐지에 활용하며 정부는 공공부문 NPU 활용처를 매년 확대할 계획이다.",
+    "source": "디지털데일리",
+    "url": "https://www.ddaily.co.kr/page/view/2026121710104787109",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-18",
+    "category": "service",
+    "title": "E8, 강원 지역주도형 AI 대전환사업 GPU팜 운영플랫폼 구축 용역 약 19억원 수주",
+    "summary": "피지컬AI·디지털트윈 기업 E8(이에이트)이 강원대학교 강릉산학협력단과 강원 지역주도형 AI 대전환사업의 GPU팜 운영플랫폼 구축 용역 계약을 체결했다고 공시했다. 회사 지분 기준 계약금액은 약 18억9800만원으로, 지역 AI 인프라 운영 소프트웨어 사업으로 매출원을 넓히고 있다.",
+    "source": "스페셜타임스",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499703",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-18",
+    "category": "other",
+    "title": "마늘 생산·저장량 감소로 다음 수확 전까지 공급 부족 전망…정부, TRQ 2천톤 우선 도입",
+    "summary": "농림축산식품부가 18일 농산물 수급조절위원회를 열고 올해 마늘 생산량과 저장량이 모두 줄어 다음 수확기 전까지 공급 부족이 예상된다고 밝혔다. 설 명절 등 수요 집중기에 대비해 저율관세할당(TRQ) 물량 중 2천톤을 우선 도입하기로 했으며, 반대로 공급과잉이 예상되는 겨울배추는 추가 수매비축에 나선다.",
+    "source": "네이트 뉴스",
+    "url": "https://m.news.nate.com/view/20261218n21873",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-18",
+    "category": "other",
+    "title": "체코 방산그룹 CSG, 튀르키예 협력사 지진 피해·폭약 공급난에 2026년 매출 가이던스 하향",
+    "summary": "체코 방산기업 체코슬로바크 그룹(CSG)이 튀르키예 협력업체 공장이 지진으로 가동을 멈추면서 공급망에 차질이 생겼다며 2026년 매출 전망을 낮췄다. 회사는 이와 함께 지속되는 폭약 공급 제약도 실적 하향 요인으로 꼽아, 탄약 수요 급증 속 방산 원자재 병목이 이어지고 있음을 보여줬다.",
+    "source": "GlobeNewswire (CSG 공시)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424265/0/en/update-on-2026-guidance-following-supply-chain-disruption.html",
+    "lang": "en",
+    "labels": []
   }
 ]
