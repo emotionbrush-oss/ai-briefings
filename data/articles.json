@@ -9711,5 +9711,64 @@
     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424265/0/en/update-on-2026-guidance-following-supply-chain-disruption.html",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-19",
+    "category": "bottleneck",
+    "title": "화웨이, 차세대 AI 칩 '어센드 960DT' 고객사에 HBM 직접 조달 요청…美 수출통제로 메모리 확보난",
+    "summary": "디인포메이션 보도에 따르면 화웨이는 내년 1분기 출시 예정인 어센드 960DT가 주로 삼성·SK하이닉스 HBM을 사용한다며 일부 고객사에 메모리를 직접 구해 오라고 요청했다. 미국의 HBM 대중 수출통제로 화웨이가 직접 물량을 확보하지 못하는 가운데, 중국 CXMT의 HBM3E 수율은 20~30% 수준에 머물러 사실상 밀수 의존을 고객에게 떠넘긴다는 지적이 나온다.",
+    "source": "The Next Web",
+    "url": "https://thenextweb.com/news/huawei-hbm-smuggling-samsung-sk-hynix-ascend-960dt",
+    "lang": "en",
+    "labels": [
+      "HBM",
+      "규제"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "bottleneck",
+    "title": "한국, 텍사스 AI 데이터센터용 가스발전소에 76억 달러 추가 투입…\"터빈 부족에 납입 미루면 가격·공기 리스크\"",
+    "summary": "한국 정부가 대미 전략투자 1호 사업인 텍사스 엔시날 6.5GW급 복합화력발전소에 76억 달러를 추가 집행하기로 했다. 자금은 주로 가스·증기 터빈 등 장납기 설비와 건설에 쓰이며, 위원회는 AI 데이터센터 수요로 가스터빈이 품귀인 상황에서 납입을 늦추면 가격 상승이나 공사 지연 위험이 있다고 설명했다.",
+    "source": "코리아중앙데일리",
+    "url": "https://www.koreajoongangdaily.com/korea/korea-commits-to-additional-76b-for-texas-power-plant-ahead-of-leetrump-summit/13030546",
+    "lang": "en",
+    "labels": [
+      "전력",
+      "장비"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "tech",
+    "title": "삼성전자, HBM4E 양산 목표 2027년 3월로 앞당겨…엔비디아 '베라 루빈 울트라' 일정에 맞춰",
+    "summary": "국내 보도를 인용한 외신에 따르면 삼성전자가 차세대 HBM4E의 양산 목표 시점을 2027년 3월로 앞당겼다. 엔비디아 베라 루빈 울트라 출시 일정에 맞춰 공급하려는 것으로, HBM 공급 부족 속에서 차세대 제품 선점 경쟁이 빨라지고 있다.",
+    "source": "Sammy Fans",
+    "url": "https://www.sammyfans.com/2026/12/14/samsung-speeding-up-its-next-big-ai-memory-chip/",
+    "lang": "en",
+    "labels": [
+      "HBM",
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "category": "service",
+    "title": "디지 파워 X, AI 컴퓨트 플랫폼과 5년 1억7,160만 달러 규모 AI 추론 계약…선급금 4,500만 달러",
+    "summary": "나스닥 상장사 디지 파워 X가 익명의 AI 컴퓨트 플랫폼과 5년간 1억7,160만 달러 규모의 AI 추론 서비스 계약을 맺었다. 연간 약 3,430만 달러 매출에 해당하며 기존 전력 부지의 1.6MW IT 부하를 활용해 2027년 6월 서비스를 시작한다. 고객이 선납하는 4,500만 달러가 GPU 구매비의 절반 이상을 충당한다.",
+    "source": "Digi Power X",
+    "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-19",
+    "category": "other",
+    "title": "콩고 세관, 구리·코발트 업체 45곳 수출 보류…中 안개로 운송 지연까지 겹쳐 구리값 반등",
+    "summary": "콩고민주공화국 세관이 연료 사용 서류 문제를 이유로 구리·코발트 생산업체 45곳의 수출을 보류시키고, 중국에서는 짙은 안개로 금속 운송이 지연되면서 가용 재고가 줄었다. 이에 LME 구리 가격은 1년 만의 저점에서 한때 3.5% 오른 톤당 1만2,047달러를 기록했고 중국 수입 구리 프리미엄은 사상 최고 수준에 근접했다.",
+    "source": "인베스팅닷컴",
+    "url": "https://kr.investing.com/news/commodities-news/article-93CH-2213601",
+    "lang": "ko",
+    "labels": []
   }
 ]
