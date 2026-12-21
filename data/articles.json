@@ -9806,5 +9806,86 @@
     "url": "https://finviz.com/news/433628/boost-run-converts-469-million-of-backlog-to-revenue-generating-production-and-surpasses-760-million-of-contracts-in-operation",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-21",
+    "category": "bottleneck",
+    "title": "오라클·오픈AI '프로젝트 주피터'용 가스관 또 지연…가동 시점 2027년 5월로 연기",
+    "summary": "에너지 트랜스퍼가 뉴멕시코의 오라클·오픈AI 데이터센터 캠퍼스에 가스를 공급할 '그린 칠레' 파이프라인의 가동일을 2027년 5월 17일로 늦췄다. 당초 2026년 8월에서 2027년 2월로 밀린 데 이은 두 번째 연기로, 회사는 사유를 밝히지 않았다. 캠퍼스 자체는 2028년 가동을 목표로 하고 있다.",
+    "source": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/20/oracle-and-openais-project-jupiter-gas-pipeline-is-delayed-again-to-may-2027/",
+    "lang": "en",
+    "labels": [
+      "전력"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "bottleneck",
+    "title": "삼성전자·SK하이닉스, 日 호리바 유량제어기 부족에 대체 공급처 물색…2027년 장비 납기 위협",
+    "summary": "반도체 장비 핵심 부품인 질량유량제어기(MFC) 공급이 달리면서 2027년 반도체 장비 납품에 차질이 우려된다. 삼성전자는 일본 호리바 제품을 대신할 공급처를 검토하고 있고, SK하이닉스는 호리바에 추가 물량을 요청하고 있는 것으로 전해졌다.",
+    "source": "DigiTimes",
+    "url": "https://digitimes.com/news/a20261218VL227/samsung-equipment-sk-hynix-production-2026.html",
+    "lang": "en",
+    "labels": [
+      "장비",
+      "부품"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "bottleneck",
+    "title": "AI 데이터센터 1MW당 구리 11.5톤…ING \"내년 구리 수요 증가분 절반은 데이터센터\"",
+    "summary": "ING의 2027년 원자재 전망에 따르면 AI 데이터센터 설비에는 전력용량 1MW당 약 11.5톤의 구리가 들어가며, 내년 구리 수요 증가분의 절반가량을 데이터센터가 차지할 것으로 예상된다. 서버 연결선과 냉각설비는 물론 초고압 케이블과 변압기까지 구리 사용처가 넓어지면서 국내 전선·전력기기 업체들도 생산능력 확충에 나서고 있다.",
+    "source": "이데일리",
+    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03532566645680816",
+    "lang": "ko",
+    "labels": [
+      "구리",
+      "전력망"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "tech",
+    "title": "이튼, AI 데이터센터용 중전압 반도체 변압기 '네오코어' 상용 출시…UL 2877 최신판 첫 인증",
+    "summary": "이튼이 800VDC를 포함해 최대 1,500VDC 부하를 지원하는 15kV·2MW급 반도체 변압기(SST) 플랫폼 '네오코어'를 상용 출시했다. 중전압 SST로는 처음으로 UL 2877 최신판 인증을 받았으며, 현재 여러 고객사가 시범사업으로 평가하고 있다. 35kV 버전도 개발 중이다.",
+    "source": "DCD",
+    "url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+    "lang": "en",
+    "labels": [
+      "변압기",
+      "전력"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "category": "service",
+    "title": "이앰빅, 다케다와의 AI 신약 협력서 두 번째 전임상 마일스톤 달성…400만 달러 수령",
+    "summary": "AI 신약개발사 이앰빅이 다케다와의 협력에서 두 번째 전임상 마일스톤을 달성해 400만 달러를 받게 됐다. 앞서 100만 달러 규모의 첫 마일스톤에 이은 것으로, 양사는 2026년 2월 최대 17억 달러 규모의 종양·면역염증 저분자 신약 설계 계약을 맺었다.",
+    "source": "Iambic 보도자료 (Finviz)",
+    "url": "https://finviz.com/news/434654/iambic-achieves-second-preclinical-milestone-in-ai-driven-collaboration-with-takeda-triggering-4-million-payment",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-21",
+    "category": "other",
+    "title": "멕시코 주유소 업계 \"최대 9개 주서 휘발유 부족\"…페멕스는 전면 품귀 부인",
+    "summary": "멕시코 주유소 사업자들이 성탄절을 앞두고 최대 9개 주에서 휘발유 공급이 부족하며, 일부 주유소는 일반 휘발유 없이 최장 4일을 버텼다고 주장했다. 국영 석유회사 페멕스와 과나후아토 주지사는 전반적인 품귀는 아니라고 반박했으며, 양측 모두 이를 가릴 수치는 내놓지 않았다.",
+    "source": "The Rio Times",
+    "url": "https://riotimesonline.com/mexico-gasoline-shortage-nine-states-station-owners-pemex-denies",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-21",
+    "category": "other",
+    "title": "철강은 공급과잉인데 항공우주·방산 소재는 공급부족…생산 가능 업체 제한적",
+    "summary": "LS증권 분석에 따르면 글로벌 철강 산업은 공급과잉을 겪고 있지만 항공우주·방위산업용 고부가 소재는 공급부족이 이어지고 있다. 생산할 수 있는 업체가 한정돼 있어 수요가 늘어도 공급을 빠르게 확대하기 어렵기 때문이다.",
+    "source": "산업일보",
+    "url": "https://kidd.co.kr/news/248551",
+    "lang": "ko",
+    "labels": []
   }
 ]
