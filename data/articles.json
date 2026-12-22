@@ -9887,5 +9887,110 @@
     "url": "https://kidd.co.kr/news/248551",
     "lang": "ko",
     "labels": []
+  },
+  {
+    "date": "2026-12-22",
+    "category": "bottleneck",
+    "title": "ASML \"美 매치법, 전 세계 반도체 공급난 악화시킬 수도\"…의회 통과에 우려 표명",
+    "summary": "미 의회가 동맹국의 대중 반도체 장비 수출 통제 강화를 압박하는 매치법(Match Act)을 통과시키자, ASML이 글로벌 칩 부족을 심화시킬 수 있다고 경고했다. 중국 내 장비 유지보수가 어려워질 가능성도 우려했으며, 당장 운영에 변화는 없고 2027년 생산능력 확대 계획도 유지한다고 밝혔다. 법안에는 대통령 거부권 행사 여지가 남아 있다.",
+    "source": "Malay Mail",
+    "url": "https://www.malaymail.com/news/money/2026/12/22/asml-warns-us-chip-curbs-could-worsen-global-semiconductor-shortages/248130",
+    "lang": "en",
+    "labels": [
+      "규제",
+      "장비"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "bottleneck",
+    "title": "반도체 장비 평균 납기 6~8개월→12개월로…삼성·SK하이닉스도 장비 확보 비상",
+    "summary": "글로벌 반도체 장비업체들이 부품 조달난으로 납품 일정을 맞추지 못하고 있다. KLA는 평균 납기가 지난해 6~8개월에서 12개월로 늘었다고 밝혔고, 램리서치는 4분기 출하 예정 장비 일부가 내년 1분기로 밀릴 수 있다고 우려했다. 업계는 AI 반도체 설비투자가 이어지는 만큼 장비 공급난이 장기화할 것으로 본다.",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/2026122261551",
+    "lang": "ko",
+    "labels": [
+      "장비",
+      "부품"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "bottleneck",
+    "title": "JP모건, CoWoS 수요 전망 하향…엔비디아 루빈 양산 지연에 \"2028년 패키징 수급 격차 해소 가능\"",
+    "summary": "JP모건이 12월 18일자 보고서에서 글로벌 CoWoS 수요 전망을 2026~2028년 각각 4%, 5%, 6% 낮췄다. 엔비디아 루빈과 아마존 트레이니엄3의 양산 속도가 예상보다 느리고, 구글 TPU는 기판 공급 제약을 받는다는 이유다. 다만 엔비디아가 TSMC에 약정한 물량을 줄인 정황은 없으며, 공급 부족은 2028년께 대부분 해소될 수 있다고 봤다.",
+    "source": "Tiger Brokers",
+    "url": "https://www.itiger.com/news/1185601832",
+    "lang": "en",
+    "labels": [
+      "패키징",
+      "GPU물량"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "tech",
+    "title": "글라시온, 구멍 뚫지 않고 구리핀 심는 AI 반도체용 유리기판 'TSG' 시제품 공개",
+    "summary": "글라시온이 열로 부드러워진 유리에 미리 만든 구리핀을 직접 삽입하는 유리기판 기술을 공개했다. 레이저 홀 가공과 식각, 도금 공정을 생략해 불량 요인을 줄이는 방식으로, 시제품은 비아 직경 100㎛·간격 70㎛를 구현했다. 2028년 4분기 양산이 목표이며 고객 평가와 대량 생산 검증은 과제로 남아 있다.",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/202612225332g",
+    "lang": "ko",
+    "labels": [
+      "유리기판",
+      "패키징"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "tech",
+    "title": "中 에테르퀴스트, AI 칩 연결용 광·전기 I/O 칩 개발에 약 1억 위안 시드 투자 유치",
+    "summary": "상하이 스타트업 에테르퀴스트(AetherQuist)가 AI 프로세서 간 데이터 전송용 I/O 칩 개발을 위해 약 1억 위안(약 1,400만 달러)의 시드 투자를 유치했다. 수직 방출 레이저(VCSEL) 2차원 배열을 회로·패키징과 통합하는 광 I/O 기술을 개발 중이다. 자금은 기술 고도화와 고객사 공동 검증에 쓰인다.",
+    "source": "The Next Web",
+    "url": "https://thenextweb.com/news/aetherquist-seed-100m-yuan-ai-optical-electrical-io-chips",
+    "lang": "en",
+    "labels": [
+      "광인터커넥트",
+      "인터커넥트"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "category": "service",
+    "title": "인텔, 바이트댄스·알리바바·텐센트서 AI 칩 200만 개 이상 구매 약속 확보…200억 달러 넘을 수도",
+    "summary": "로이터는 소식통을 인용해 중국 3사가 인텔의 차기 AI 칩 '크레센트 아일랜드'를 200만 개 이상 구매하기로 약속했다고 보도했다. 칩 가격은 개당 8,000~1만1,000달러로, 중국 출하가 중단된 엔비디아 RTX 프로 5500의 대안으로 제시되고 있다. 양산은 2027년 2분기 시작될 전망이며, 구속력 있는 확정 주문인지는 불분명하고 미국 수출 규제도 변수다.",
+    "source": "Reuters (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-22",
+    "category": "service",
+    "title": "서프에어 모빌리티, 플렉스젯 모회사와 최대 5,100만 달러 규모 AI 소프트웨어 계약",
+    "summary": "서프에어 모빌리티가 플렉스젯 모회사와 AI 기반 항공 운영 소프트웨어 '서프OS' 공급 계약을 맺었다. 2027년 1월부터 3년간 최대 2,700만 달러이며, 1년씩 두 차례 연장하면 연 최대 1,200만 달러가 추가된다. 팔란티어 기술을 활용한 이 소프트웨어는 플렉스젯, 센티언트젯, FXAIR에 적용된다.",
+    "source": "Surf Air Mobility 보도자료 (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/technology/articles/surf-air-mobility-announces-surfos-113000727.html",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-22",
+    "category": "service",
+    "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주…첫 코이카 사업",
+    "summary": "엘리스그룹이 코이카의 세네갈 AI 전환센터 구축 사업에서 사업관리컨설팅(PMC) 용역을 수주했다. 한국생산성본부, KAIST와 컨소시엄을 이뤄 2033년까지 국가 AI 전환 거점센터를 구축한다. 엘리스그룹은 AI 교육 플랫폼 구축과 교육과정 개발을 맡는다.",
+    "source": "유니콘팩토리",
+    "url": "https://www.unicornfactory.co.kr/article/2026122217242362141",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-22",
+    "category": "other",
+    "title": "영국 잉글랜드, 올해 의약품 공급 부족 주 2건 이상 발생…약국협회 \"공급 위기\"",
+    "summary": "영국 전국약국협회(NPA)가 정부 자료를 분석한 결과 올해 1~11월 잉글랜드에서 의약품 부족 통지가 107건 발령돼 주당 2건을 넘었다. 항암 부작용 치료제와 진통제 등 환자 안전 위험이 큰 품목도 포함됐다. 협회는 제약사·도매상·약국·NHS가 참여하는 정부 주도 공급 태스크포스를 시급히 구성하라고 촉구했다.",
+    "source": "ITV News",
+    "url": "https://www.itv.com/news/2026-12-20/england-facing-medical-supply-crisis-with-more-than-two-shortages-a-week",
+    "lang": "en",
+    "labels": []
   }
 ]
