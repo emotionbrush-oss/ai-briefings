@@ -9992,5 +9992,133 @@
     "url": "https://www.itv.com/news/2026-12-20/england-facing-medical-supply-crisis-with-more-than-two-shortages-a-week",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "bottleneck",
+    "title": "美 최대 전력망 PJM, 2029/30 용량경매서 16.3GW 부족…상한가 낙찰에도 신뢰도 기준 미달",
+    "summary": "PJM이 22일 발표한 2029/30년 용량경매에서 확보 물량이 신뢰도 기준보다 1만6,313MW 모자라, 6,500~6,800MW 수준이던 앞선 두 차례 경매의 부족분을 두 배 이상 웃돌았다. 낙찰가는 전 구역에서 상한인 MW-일당 337.83달러였다. PJM은 데이터센터 중심의 수요 증가를 주된 원인으로 꼽으며 신규 전력 공급이 시급하다고 밝혔다.",
+    "source": "PJM (PR Newswire 보도자료)",
+    "url": "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html",
+    "lang": "en",
+    "labels": [
+      "전력",
+      "전력망"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "bottleneck",
+    "title": "中 네이멍구 34GW AI 데이터센터 계획, 변전소 포화에 발목…실제 완공은 4GW 그쳐",
+    "summary": "세미애널리시스 분석에 따르면 중국 네이멍구에 약정된 데이터센터 용량 약 34GW 가운데 실제 인도된 물량은 약 4GW에 불과하다. 발전 설비는 300GW에 달하지만 데이터센터 단지에 전력을 대는 주요 변전소가 거의 포화 상태이고 단지 내 소규모 변전소 건설도 늦어지고 있다. 2027년에도 전력망 접속이 빠듯할 것으로 전망됐다.",
+    "source": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+    "lang": "en",
+    "labels": [
+      "전력망",
+      "전력"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "bottleneck",
+    "title": "트렌드포스, 한 달 만에 전망 뒤집어 \"2027년 D램 소폭 공급과잉 가능성\"…마이크론은 \"더 빠듯\"",
+    "summary": "트렌드포스가 최신 보고서에서 2027년 D램 시장이 공급 부족에서 소폭 공급 과잉으로 돌아설 수 있다고 전망했다. 중국 클라우드 업체들의 주문 축소로 서버용 D램 재고가 쌓이고 있다는 점을 배경으로 들었다. 반면 마이크론은 2027~2028년 D램 수급이 올해보다 더 빠듯할 것으로 보고 있어 시각이 엇갈린다.",
+    "source": "KMJ",
+    "url": "https://www.kmjournal.net/news/articleView.html?idxno=14758",
+    "lang": "ko",
+    "labels": [
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "bottleneck",
+    "title": "공급망 업계 \"50~200MW급 대형 AI 데이터센터 건설, 향후 2년 크게 둔화\"…소형 중심 재편 가능성",
+    "summary": "디지타임스는 공급망 관계자들을 인용해 50~200MW 규모의 대형 AI 데이터센터 건설이 앞으로 2년간 크게 둔화할 가능성이 높다고 보도했다. 세 갈래의 압박이 겹치면서 확장의 중심이 대형에서 소형으로 옮겨갈 수 있으며, 되돌리기 어려운 구조적 추세가 될 수 있다는 관측이다.",
+    "source": "DigiTimes",
+    "url": "https://www.digitimes.com/news/a20261223PD215/data-data-center-financing-demand.html",
+    "lang": "en",
+    "labels": [
+      "부지"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "bottleneck",
+    "title": "대만 파인텍 \"中 AI 액체냉각 센서 주문 급증\"…내년 1분기 출하 몰려 공급 압박",
+    "summary": "센서 업체 파인텍은 AI 서버 액체냉각용 센서 수요가 지역별로 엇갈리고 있다고 밝혔다. 대만 ODM과 시스템 업체의 주문은 잠잠한 반면 중국 고객 수요는 크게 늘었고, 출하가 2027년 1분기에 집중되면서 공급에 부담이 되고 있다.",
+    "source": "DigiTimes",
+    "url": "https://www.digitimes.com/news/a20261223PD211/liquid-cooling-demand-taiwan-2027-2026.html",
+    "lang": "en",
+    "labels": [
+      "냉각",
+      "부품"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "tech",
+    "title": "삼성전자, 브로드컴과 차세대 AI 칩용 '패널레벨패키징' 공정 검증…TSMC 대안 노린다",
+    "summary": "삼성전자가 천안 5공장에서 운영 중인 패널레벨패키징(PLP) 라인에서 브로드컴이 차세대 AI 칩 적용을 위한 공정을 검증하고 있는 것으로 보도됐다. PLP는 둥근 웨이퍼 대신 사각 패널을 쓰는 방식이다. 삼성전자는 생산라인을 2개로 늘리는 방안도 검토 중인 것으로 전해졌다.",
+    "source": "서울경제",
+    "url": "https://m.sedaily.com/article/20129891",
+    "lang": "ko",
+    "labels": [
+      "패키징"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "tech",
+    "title": "\"내년 맞춤형 AI 칩 출하량, GPU 첫 추월\"…구글 TPU 801만개로 134% 증가 전망",
+    "summary": "디지타임스 리서치는 2027년 맞춤형 AI 가속기(ASIC) 출하량이 110.9% 늘어난 1,526만개로 전체의 약 59%를 차지하며 처음으로 GPU를 앞설 것으로 내다봤다. 구글 TPU는 801만개로 엔비디아(910만개)를 바짝 추격하고, 구글의 HBM 수요는 올해의 약 3배로 추산됐다.",
+    "source": "이데일리",
+    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02151686645681800",
+    "lang": "ko",
+    "labels": [
+      "ASIC",
+      "HBM"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "category": "service",
+    "title": "이스라엘 정부, 네비우스와 6년간 7억8천만 달러 규모 AI 컴퓨팅 계약…2027년 11월부터 GPU 제공",
+    "summary": "이스라엘 국가AI국과 재무부가 AI 클라우드 기업 네비우스와 약 26억 셰켈(7억8천만 달러) 규모의 6년 계약을 맺었다. 정부가 칩을 직접 사거나 인프라를 짓지 않고 학계·공공·산업계에 첨단 연산 자원을 제공하는 구조다. 첫 엔비디아 GPU는 2027년 11월부터 이용할 수 있을 것으로 예상된다.",
+    "source": "Yahoo News",
+    "url": "https://www.yahoo.com/news/articles/israel-signs-780-million-deal-122818726.html",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "service",
+    "title": "제논, NH투자증권 전사 AI 플랫폼 구축 사업 약 21억원에 수주…IB·PB 업무에 에이전트 적용",
+    "summary": "제논이 NH투자증권의 약 21억원 규모 클라우드 기반 전사 AI 플랫폼 구축 사업을 따냈다. 자사 플랫폼 '제노스 2.0'으로 대규모언어모델과 사내외 데이터, 업무 시스템을 연결하고 투자금융(IB)과 자산관리(PB) 업무에 특화된 AI 에이전트를 적용할 계획이다.",
+    "source": "ZDNet Korea",
+    "url": "https://zdnet.co.kr/view/?no=20261221152425",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "other",
+    "title": "세계 쌀 생산 11년 만에 감소 전망…美 쌀 선물 18년 만에 최고치",
+    "summary": "국제곡물이사회(IGC)가 이번 작황 연도 세계 쌀 생산량이 11년 만에 처음 줄어들 것으로 내다본 가운데 미국 쌀 선물 가격이 18년 만에 최고치를 기록했다. 쌀값 급등이 세계 식료품 물가를 끌어올릴 수 있다는 우려가 나온다.",
+    "source": "아시아투데이",
+    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009145",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-23",
+    "category": "other",
+    "title": "S&P글로벌 \"유럽 디젤 시장, 러시아·걸프산 공급 공백에 2027년까지 빠듯\"",
+    "summary": "S&P글로벌은 러시아와 걸프 지역의 공급 부족이 이어지면서 유럽 디젤 시장이 2027년에도 빠듯한 상태를 유지할 것으로 전망했다. 다만 수요 약세로 가격은 2026년 기록한 최고치보다는 낮은 수준에 머물 것으로 내다봤다.",
+    "source": "IntelliNews",
+    "url": "https://www.intellinews.com/europes-diesel-market-stays-tight-into-2027-on-lost-russian-gulf-supply-sp-global/",
+    "lang": "en",
+    "labels": []
   }
 ]
