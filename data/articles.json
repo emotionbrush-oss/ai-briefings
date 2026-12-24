@@ -10120,5 +10120,98 @@
     "url": "https://www.intellinews.com/europes-diesel-market-stays-tight-into-2027-on-lost-russian-gulf-supply-sp-global/",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-24",
+    "category": "bottleneck",
+    "title": "삼성전자·SK하이닉스, 메모리 장기공급계약 최장 5년→7년으로 확대…2033년 물량까지 선점 경쟁",
+    "summary": "서울경제는 삼성전자와 SK하이닉스가 글로벌 빅테크와 맺는 메모리 장기공급계약 기간이 최장 5년에서 7년으로 늘었다고 업계를 인용해 보도했다. 기존 5년 계약을 2년 연장한 고객도 있고 처음부터 7년으로 계약한 고객도 있는 것으로 전해졌다. 고객사명과 물량, 가격은 공개되지 않았다.",
+    "source": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
+    "lang": "en",
+    "labels": [
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "bottleneck",
+    "title": "美 뉴욕주, 대형 데이터센터 신규 건설 중단 2027년 말까지 연장…주지사 법안 서명",
+    "summary": "캐시 호컬 뉴욕 주지사가 대형 데이터센터 규제 법안에 서명해 36MW 이상 하이퍼스케일 시설의 신규 개발 중단이 2027년 말까지 이어지게 됐다. 20MW 이상 시설은 2040년까지 전력의 70% 이상을 재생에너지로 조달해야 한다. 세부 기준은 후속 입법으로 조정될 예정이다.",
+    "source": "The Real Deal",
+    "url": "https://therealdeal.com/new-york/2026/12/24/hochul-signs-data-center-bill-extending-moratorium/",
+    "lang": "en",
+    "labels": [
+      "규제",
+      "부지"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "tech",
+    "title": "SK하이닉스, 美 새너제이에 'AI 테스트베드' 추진…엔비디아·AMD 칩과 메모리 직접 검증",
+    "summary": "트렌드포스가 연합뉴스를 인용한 보도에 따르면 SK하이닉스가 미국 새너제이에 1~5MW 규모의 시험용 데이터센터를 단계적으로 구축할 계획이다. 엔비디아·AMD의 AI 칩과 자사 메모리를 함께 구동하며 전력·발열 효율 등을 검증하는 시설로, 맞춤형 HBM 강화 전략의 일환이다.",
+    "source": "TrendForce",
+    "url": "https://trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-builds-u-s-testbed-to-validate-memory-with-nvidia-amd-ai-chips-amid-custom-hbm-push",
+    "lang": "en",
+    "labels": [
+      "HBM",
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "tech",
+    "title": "中 란쿤마이크로, AI 연산용 실리콘 포토닉스 연결 칩에 수억 위안 프리A 투자 유치",
+    "summary": "상하이의 란쿤마이크로가 AI 클러스터의 GPU를 빛으로 연결하는 실리콘 포토닉스 칩 개발을 위해 수억 위안 규모의 프리A 투자를 유치했다. 이 회사는 NPO·CPO·광 I/O 제품군을 개발하고 있으며, 조달 자금은 제품 개발과 양산에 쓸 계획이다.",
+    "source": "Longbridge",
+    "url": "https://longbridge.com/en/news/309575035",
+    "lang": "en",
+    "labels": [
+      "광인터커넥트"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "tech",
+    "title": "日 히타치, 전력망 접속 기다리지 않고 가동하는 '모듈형 AI 데이터센터' 표준 모델 마련",
+    "summary": "히타치제작소가 6MW 단위로 증설할 수 있는 모듈형 AI 데이터센터 표준 모델을 마련했다. 엔비디아 최신 랙의 전력·냉각 요건에 맞췄고, 연료전지와 축전지를 활용하면 전력망에 연결하지 않고도 가동할 수 있다. 첫 프로젝트는 가나가와현에서 2027회계연도 내 완공을 목표로 검토 중이다.",
+    "source": "EE Times Japan",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/23/news031.html",
+    "lang": "ja",
+    "labels": [
+      "전력",
+      "냉각"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "category": "service",
+    "title": "美 DARPA, 알타나 AI로 군 공급망 지도 구축…500만 달러 계약",
+    "summary": "미 국방고등연구계획국(DARPA)이 500만 달러 규모 계약으로 알타나의 AI 플랫폼 '네트워크 인텔리전스'를 도입한다. 하위 협력업체까지 군 공급망을 지도화해 단일 장애 지점과 해외 의존도를 찾아내는 데 활용한다.",
+    "source": "DefenseScoop",
+    "url": "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai/",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-24",
+    "category": "other",
+    "title": "월가 투자은행 \"내년 브렌트유 70달러대 중후반…정제설비 부족에 경유 품귀는 지속\"",
+    "summary": "월가 투자은행들은 내년 브렌트유 가격이 배럴당 70달러대 중후반에 머물 것으로 내다봤다. 다만 원유가 넉넉해도 이를 처리할 정제설비가 부족해 경유와 항공유 등 석유제품의 품귀는 이어질 것으로 우려했다.",
+    "source": "파이낸셜뉴스",
+    "url": "https://www.fnnews.com/news/202612240218580819",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-24",
+    "category": "other",
+    "title": "신약 개발 붐에 실험용 원숭이 품귀…중국서 마리당 약 2만7천 달러까지 호가",
+    "summary": "신약 개발 수요가 늘면서 전임상 시험에 쓰는 실험용 원숭이가 부족해져 중국 공급업체들이 마리당 약 18만 위안(약 2만7천 달러)을 부르고 있다. 코로나19 시기의 국제 공급망 차질이 이어진 데다 번식과 사육에 오랜 시간이 걸려 공급을 빠르게 늘리기 어려운 상황이다.",
+    "source": "BusinessToday",
+    "url": "https://www.businesstoday.in/world/story/costly-monkeys-halt-ais-drug-discovery-race-prices-soar-to-27000-amid-global-shortage-575453-2026-12-24",
+    "lang": "en",
+    "labels": []
   }
 ]
