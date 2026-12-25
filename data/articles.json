@@ -10213,5 +10213,112 @@
     "url": "https://www.businesstoday.in/world/story/costly-monkeys-halt-ais-drug-discovery-race-prices-soar-to-27000-amid-global-shortage-575453-2026-12-24",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-25",
+    "category": "bottleneck",
+    "title": "美 전력사 엔터지, 메타 하이페리온 데이터센터용 송전선 부지 확보 위해 토지주 14명 상대 소송",
+    "summary": "엔터지 루이지애나가 메타의 하이페리온 AI 데이터센터에 전력을 보낼 약 58마일 길이의 500kV 송전선 부지를 확보하려고 토지주 14명을 상대로 토지 수용 소송을 냈다. 일부 농가는 2,000달러 미만의 보상 제안을 거부하며 사실상 민간 기업을 위한 송전선이라고 반발하고 있다. 엔터지는 메타 유치 이전부터 계획된 노선이며 모든 고객에게 이익이 된다는 입장이다.",
+    "source": "Tom's Hardware",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
+    "lang": "en",
+    "labels": [
+      "전력망",
+      "부지"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "bottleneck",
+    "title": "AI 자금조달 병목 현실화…MLCC·PCB 부품업계, 2028년 이후 수요 우려 확산",
+    "summary": "데이터센터를 지어 컴퓨팅을 판매하는 네오클라우드들이 투자금 조달과 금융권 대출에 어려움을 겪으면서 부품업계에서 2028년 이후 수요를 확신하기 어렵다는 우려가 커지고 있다. 데이터센터 가동 지연 가능성까지 겹치며 한·중·일 MLCC 업체 주가가 고점 대비 크게 떨어졌고, PCB 업체들의 주가도 2028년 실적 전망에 비해 낮게 평가되고 있다.",
+    "source": "디지털투데이",
+    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724577",
+    "lang": "ko",
+    "labels": [
+      "부채",
+      "MLCC"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "bottleneck",
+    "title": "트렌드포스 \"2027년에도 HBM 공급 빠듯\"…삼성전자, 점유율 40%로 매출 1위 탈환 전망",
+    "summary": "트렌드포스는 메모리 3사가 HBM 생산능력을 늘리고 차세대 제품 전환을 서두르고 있지만 2027년에도 공급이 빠듯할 것으로 내다봤다. 삼성전자의 HBM 매출 점유율은 2026년 34%에서 2027년 40%로 올라 1위를 되찾고, SK하이닉스는 45%에서 32%로 낮아질 것으로 예상했다.",
+    "source": "TrendForce",
+    "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
+    "lang": "en",
+    "labels": [
+      "HBM",
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "tech",
+    "title": "AI 네트워크 고속화에 통신용 ASIC도 칩렛으로…고속 인터커넥트·첨단 패키징 수요 확대",
+    "summary": "트렌드포스는 스위치 칩 성능이 51.2Tbps에서 102.4Tbps로 높아지면서 단일 다이 설계가 한계에 부딪혀 네트워크용 ASIC이 칩렛 구조로 옮겨갈 것으로 분석했다. 스위칭 로직과 고속 SerDes, 입출력 회로를 나눠 각각에 맞는 공정으로 만드는 방식이다. 다만 AI 가속기와 함께 한정된 첨단 패키징 생산능력을 두고 경쟁이 심해질 수 있다고 봤다.",
+    "source": "TrendForce",
+    "url": "https://www.trendforce.com/presscenter/news/20261222-13368.html",
+    "lang": "en",
+    "labels": [
+      "ASIC",
+      "패키징",
+      "인터커넥트"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "tech",
+    "title": "TSMC, 고객 설계 3D 메모리를 AI 칩 위에 쌓는 '메모리 파운드리' 모델 검토",
+    "summary": "대만 공상시보 보도에 따르면 TSMC가 AI 칩 고객이 설계한 3D D램·S램을 위탁 생산해 로직 칩 위에 직접 적층하는 사업 모델을 검토하고 있다. 범용 메모리를 파는 대신 커패시터 없는 구조와 수직 적층으로 메모리 대역폭을 크게 높이는 방향이며, 층간 발열이 주요 과제로 꼽힌다. 관련 기업이 공식 확인한 내용은 아니다.",
+    "source": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/",
+    "lang": "en",
+    "labels": [
+      "메모리",
+      "파운드리",
+      "패키징"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "category": "service",
+    "title": "뉴 에라 에너지, AI 기업과 텍사스 데이터센터 부지 15년 임대계약…약정 매출 약 52억 달러",
+    "summary": "뉴 에라 에너지&디지털이 텍사스 엑터카운티 데이터센터 캠퍼스 1단계 180MW를 이름을 밝히지 않은 AI 기업에 15년간 임대하는 계약을 맺었다. 최초 임대 기간의 약정 매출은 약 52억 달러, 연평균 임대료는 약 3억4,800만 달러이며 운영비와 전력비는 대부분 임차인이 부담한다.",
+    "source": "New Era Energy & Digital 보도자료 (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/technology/ai/articles/era-energy-digital-signs-15-130000676.html",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-25",
+    "category": "service",
+    "title": "플리토, 글로벌 IT기업과 98억 원 규모 AI 언어모델용 데이터 공급계약",
+    "summary": "플리토가 글로벌 IT기업에 AI 언어모델 연구개발용 데이터를 공급하는 약 98억 원(733만 달러) 규모 계약을 공시했다. 2025년 연결 매출의 27.25%에 해당하며 계약 기간은 2026년 12월 22일부터 2027년 5월 11일까지다. 상대방 이름은 영업비밀 보호 요청에 따라 공개되지 않았다.",
+    "source": "디지털투데이",
+    "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=724948",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-25",
+    "category": "other",
+    "title": "앵글로아메리칸, 칠레 로스브론세스 구리광산 가동 중단 15영업일 연장",
+    "summary": "앵글로아메리칸이 칠레 로스브론세스 구리광산을 12월 24일부터 15영업일 더 멈춘다고 밝혔다. 앞서 19일 시작된 10일간의 중단 명령에 이은 조치로, 재가동은 전기동(캐소드) 공장 용수 설비 보수와 당국 승인에 달려 있다. 가동 중단 소식에 구리 가격은 톤당 1만2,000달러 안팎으로 올랐다.",
+    "source": "MINING.COM",
+    "url": "https://www.mining.com/anglo-american-extends-los-bronces-halt-for-15-business-days/",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2026-12-25",
+    "category": "other",
+    "title": "중국 조선소까지 선박 엔진 부족…국내 엔진업체 수주 기회 확대",
+    "summary": "대신증권은 24일 보고서에서 중국 조선소의 선박 엔진 공급 부족이 국내 엔진업체에 기회가 될 수 있다고 분석했다. 신조 발주 증가와 선박 대형화로 고출력 엔진 수요가 늘면서 국내 업체의 판매량과 수주 경쟁력이 높아질 것이라는 전망이다.",
+    "source": "핀포인트뉴스",
+    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517777",
+    "lang": "ko",
+    "labels": []
   }
 ]
