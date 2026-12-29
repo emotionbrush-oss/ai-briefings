@@ -10579,5 +10579,74 @@
     "url": "https://www.seoul.co.kr/news/plan/no-passengers-KoreanAir/2026/12/28/20261228001006",
     "lang": "ko",
     "labels": []
+  },
+  {
+    "date": "2026-12-29",
+    "category": "bottleneck",
+    "title": "트렌드포스 \"내년 1분기 D램 계약가 3~8% 상승으로 둔화, 낸드는 3~8% 하락 전환\"",
+    "summary": "트렌드포스는 2027년 1분기 범용 D램 계약가격이 전 분기보다 3~8% 오르는 데 그치고, 낸드플래시는 3~8% 내릴 것으로 내다봤다. 미국의 수출통제 강화로 중국 클라우드 업체와 해외 네오클라우드가 서버 구매 계획을 크게 줄인 영향이다. 낸드 중에서는 기업용 SSD만 가격이 보합을 유지할 것으로 예상됐다.",
+    "source": "TrendForce",
+    "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
+    "lang": "en",
+    "labels": [
+      "메모리",
+      "낸드",
+      "규제"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "bottleneck",
+    "title": "AI 서버 전력반도체 수요에 성숙공정도 빠듯…일부 파운드리 단가 내년 1분기 20% 인상설",
+    "summary": "반도체 공급망에서 일부 성숙공정 파운드리 가격이 2027년 1분기에 약 20% 오를 수 있다는 관측이 나왔다. TSMC와 삼성전자가 8인치 생산능력을 줄이는 가운데 AI 서버용 전력관리칩과 전력반도체 수요가 급증한 것이 배경이다. 다만 공급망 소식통을 인용한 보도로, 대상 공정과 고객은 공개되지 않았다.",
+    "source": "Longbridge",
+    "url": "https://longbridge.com/en/news/309926040",
+    "lang": "en",
+    "labels": [
+      "파운드리",
+      "전력반도체"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "tech",
+    "title": "TSMC·삼성·인텔, AI 칩용 패널레벨패키징 투자 속도…TSMC CoPoS는 2028년 양산 전망",
+    "summary": "AI 칩 패키지에 들어가는 로직과 HBM이 늘면서 원형 웨이퍼 대신 사각 패널을 쓰는 패널레벨패키징 도입이 2027년 빨라질 전망이다. TSMC는 차세대 기술 CoPoS의 장비 투자를 내년에 늘리고 2028년경 양산할 것으로 업계는 보고 있다. 인텔은 240×240mm 크기에 실리콘 브리지 200개 이상을 넣는 패키지를 로드맵에 올린 것으로 전해졌다.",
+    "source": "TrendForce",
+    "url": "https://www.trendforce.com/news/2026/12/28/news-panel-level-packaging-may-accelerate-in-2027-as-tsmc-eyes-copos-tools-samsung-intel-advance-plans",
+    "lang": "en",
+    "labels": [
+      "패키징"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "category": "service",
+    "title": "한화시스템, 233억 원 규모 '자율전투 AI' 개발 과제 협약…2030년 5월까지 수행",
+    "summary": "한화시스템이 국방기술진흥연구소와 거대언어모델 기반 자율전투체계 AI 에이전트 기술개발 과제 협약을 맺었다. 사업 규모는 약 233억 원으로, 한화에어로스페이스·KAIST와 함께 2030년 5월까지 진행한다. 자연어 명령을 이해해 임무를 계획하는 에이전트와 무인차량·드론을 제어하는 피지컬 AI를 개발한다.",
+    "source": "파이낸셜뉴스",
+    "url": "https://fnnews.com/news/202612290846187019",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-29",
+    "category": "service",
+    "title": "시선AI, 인천공항 탑승동 AI 얼굴인식 게이트 12억3,750만 원에 수주",
+    "summary": "시선AI가 인천국제공항공사와 12억3,750만 원 규모의 탑승동 이동여객확인기기 설치 계약을 체결했다. 2025년 연결 매출의 약 8.9%에 해당하며 사업 기간은 2027년 8월까지다. 얼굴인식으로 탑승권과 생체정보를 대조하는 게이트 16대를 제작·설치하고 기존 스마트패스 시스템과 연동한다.",
+    "source": "아시아경제",
+    "url": "https://view.asiae.co.kr/article/2026122909372862784",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-29",
+    "category": "other",
+    "title": "하나증권 \"2027년 천연고무 부족 심화 대비해야\"…엘니뇨·태국 낙엽병에 생산 부진",
+    "summary": "하나증권은 엘니뇨 장기화와 태국 고무나무 낙엽병 확산으로 천연고무의 구조적 공급 부족이 심해질 것으로 전망했다. 천연고무생산국협회는 올해 세계 공급 부족분을 약 31만 톤으로 추산한다. 내년 1월부터 계절적 감산기에 들어가 부족이 더 커지고, 대체재인 합성고무 가격도 강세를 보일 수 있다는 분석이다.",
+    "source": "CNews",
+    "url": "http://www.thecommoditiesnews.com/news/articleView.html?idxno=12402",
+    "lang": "ko",
+    "labels": []
   }
 ]
