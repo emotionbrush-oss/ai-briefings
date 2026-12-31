@@ -10747,5 +10747,130 @@
     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/123026-fujairah-data-oil-product-stockpiles-end-2026-with-record-annual-drop",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2026-12-31",
+    "category": "bottleneck",
+    "title": "브로드컴·마벨 광통신용 DSP 칩 납기 최장 2년…\"지금 주문하면 2028년 말 수령\"",
+    "summary": "AI 서버 간 광통신에 쓰이는 브로드컴·마벨의 고속 DSP 칩을 주문한 일부 고객이 최장 2년의 납기를 통보받고 있다고 트렌드포스를 인용한 보도가 나왔다. 두 회사 모두 TSMC 첨단 공정에 의존하는데 생산능력이 빠듯한 것이 원인으로 꼽힌다. 올해 DSP 가격은 약 10% 오른 것으로 집계됐다.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html",
+    "lang": "en",
+    "labels": [
+      "광인터커넥트",
+      "부품",
+      "파운드리"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "bottleneck",
+    "title": "엔비디아, 삼성전기 AI 기판 설비에 9조 원 투자 추진…내년 1월 계약 전망",
+    "summary": "엔비디아가 AI 반도체용 FC-BGA 기판 물량을 확보하기 위해 삼성전기 세종·부산사업장 증설에 각각 약 7조 원, 2조 원을 투자할 예정이라고 한국경제가 보도했다. 양사는 내년 1월 계약을 맺을 것으로 알려졌으나 투자 규모를 공식 확인하지는 않았다. AI 기판 납기는 평소의 4배 수준인 48~56주까지 늘어난 상태로 전해졌다.",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/202612313542i",
+    "lang": "ko",
+    "labels": [
+      "패키징",
+      "부품"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "bottleneck",
+    "title": "삼성전자·SK하이닉스 中 공장 장비 반입 허가 31일 만료…갱신은 해 넘길 듯",
+    "summary": "미국 정부가 삼성전자 시안 공장과 SK하이닉스 우시·다롄 공장에 대한 내년도 장비 반입 허가를 30일까지 내주지 않았다. 갱신이 늦어지면 내년 1월부터는 규제 대상 장비와 부품을 건별로 허가받아야 한다. 업계는 당장 가동 차질은 없겠지만 공백이 길어지면 문제가 될 수 있다고 본다.",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/2026123018601",
+    "lang": "ko",
+    "labels": [
+      "규제",
+      "장비",
+      "메모리"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "tech",
+    "title": "엔비디아, 액침냉각 서버의 발열 지점에 냉각액 직접 쏘는 AI 제어 노즐 특허 취득",
+    "summary": "엔비디아가 액침냉각 서버 내부에 노즐이 달린 분배관을 넣어 국소 발열 지점으로 냉각액을 분사하는 기술의 미국 특허를 12월 29일 취득했다. 노즐의 각도와 거리, 유량을 신경망으로 조절하는 방식도 포함됐다. 다만 특허 단계로, 제품화 계획이 발표된 것은 아니다.",
+    "source": "Wccftech",
+    "url": "https://wccftech.com/nvidia-patents-ai-controlled-swiveling-coolant-nozzles-to-snipe-hotspots-that-liquid-baths-miss-preventing-server-meltdowns/",
+    "lang": "en",
+    "labels": [
+      "냉각"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "tech",
+    "title": "엔비디아 고객사들 대안 모색에 구글 TPU·AMD 약진…메타, 내년 TPU 물량 임차",
+    "summary": "엔비디아 일부 유통사의 주문 취소가 늘어나는 가운데 구글과 AMD의 AI 칩이 대안으로 부상하고 있다고 로이터가 업계 관계자를 인용해 보도했다. 메타는 구글·블랙스톤이 지원하는 크럭스AI의 2027년 TPU 용량 대부분을 빌리기로 한 것으로 전해졌다. AI를 활용한 소프트웨어 개발로 쿠다(CUDA) 의존도를 낮추기 쉬워진 점도 배경으로 꼽혔다.",
+    "source": "The Star (Reuters)",
+    "url": "https://thestar.com.my/business/business-news/2026/12/31/google-amd-gain-ground-as-nvidia-customers-explore-alternatives",
+    "lang": "en",
+    "labels": [
+      "ASIC"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "category": "service",
+    "title": "中 진하이가오커 자회사, 31억6천만 위안 규모 AI 연산 서비스 계약 2건 체결",
+    "summary": "중국 진하이가오커(金海高科)의 항저우 자회사가 고객사 두 곳과 총 약 31억6,100만 위안 규모의 연산 서비스 계약을 맺었다고 30일 공시했다. 이 중 약 27억4,200만 위안은 법적 구속력이 있는 금액이며, 서비스 기간은 두 건 모두 60개월이다. 회사는 자금 조달과 공급망, 납품 검수 등의 위험도 함께 알렸다.",
+    "source": "중국증권보(中证网)",
+    "url": "https://www.cs.com.cn/ssgs/01/2026/12/30/detail_2026123010063190.html",
+    "lang": "zh",
+    "labels": []
+  },
+  {
+    "date": "2026-12-31",
+    "category": "service",
+    "title": "中 카이푸윈 자회사, 국유 통신사에 4억1,800만 위안 규모 AI 연산 일체형 장비 공급",
+    "summary": "중국 카이푸윈(开普云)의 완전자회사가 한 중앙 국유 통신사와 AI 연산 일체형 장비 구매계약 2건을 체결했다고 31일 공시했다. 합산 계약금액은 세금을 포함해 약 4억1,800만 위안이다.",
+    "source": "매일경제신문(每经网)",
+    "url": "https://www.nbd.com.cn/articles/2026-12-31/4692878.html",
+    "lang": "zh",
+    "labels": []
+  },
+  {
+    "date": "2026-12-31",
+    "category": "service",
+    "title": "中 슈퍼맵, 올해 AI 관련 신규 수주 1억7천만 위안…전년 대비 47.5% 증가",
+    "summary": "중국 공간정보 소프트웨어 기업 슈퍼맵(超图软件)이 2026년 AI 기술·제품이 포함된 신규 수주가 1억7,000만 위안으로 전년보다 47.5% 늘었다고 31일 공시했다. 수주처는 자연자원, 수자원, 에너지, 공항 등 여러 분야에 걸쳐 있다.",
+    "source": "36Kr",
+    "url": "https://36kr.com/newsflashes/4136113803404803",
+    "lang": "zh",
+    "labels": []
+  },
+  {
+    "date": "2026-12-31",
+    "category": "service",
+    "title": "루닛, 이집트 국가 유방암 검진 사업에 AI 솔루션 공급…대상 여성 약 2,800만 명",
+    "summary": "루닛이 이집트 정부가 추진하는 국가 유방암 검진 사업의 AI 공급사로 선정돼 유방촬영술 영상분석 솔루션 '루닛 인사이트 MMG'를 공급한다. 이집트 정부는 약 3년간 여러 AI 기업의 기술과 임상 근거, 가격 등을 평가했다. 현지 검진센터에 단계적으로 도입될 예정이며 계약금액은 공개되지 않았다.",
+    "source": "이투데이",
+    "url": "https://www.etoday.co.kr/news/view/2665654",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-31",
+    "category": "service",
+    "title": "넥사다이내믹스, 일본에 AI GPU 서버 약 23억 원 공급…첫 자체생산 계약",
+    "summary": "넥사다이내믹스가 일본 AI 부속품 업체와 22억9,910만 원 규모의 AI GPU 서버 공급계약을 맺었다고 30일 공시했다. 최근 매출액의 17.67%에 해당하며 계약기간은 2027년 1월 30일까지다. 시흥 생산거점에서 직접 제조해 공급하는 첫 계약이다.",
+    "source": "이투데이",
+    "url": "https://www.etoday.co.kr/news/view/2667071",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2026-12-31",
+    "category": "other",
+    "title": "남아공 가우텡주 의약품 부족 지속…만성질환 약 7종은 재고 두 달 치 미만",
+    "summary": "남아프리카공화국 가우텡주 보건부가 주 전역의 의약품 부족 사태에 대해 2027년 1월 중순까지 종합 해명을 내놓아야 한다. 보건부는 세계 공급망 차질과 더반항 운송 지연, 공급업체의 납품 부진을 원인으로 들었다. 만성질환 치료제 7종은 남은 재고가 두 달 치에 못 미치는 것으로 알려졌다.",
+    "source": "allAfrica",
+    "url": "https://allafrica.com/stories/202612310169.html",
+    "lang": "en",
+    "labels": []
   }
 ]
