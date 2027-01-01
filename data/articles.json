@@ -10872,5 +10872,109 @@
     "url": "https://allafrica.com/stories/202612310169.html",
     "lang": "en",
     "labels": []
+  },
+  {
+    "date": "2027-01-01",
+    "category": "bottleneck",
+    "title": "전력난에 빅테크 자가발전 확산…골드만 \"신규 데이터센터 용량 3분의 1은 전력망과 분리\"",
+    "summary": "송전선과 변전소 확충이 수요를 따라가지 못하자 빅테크가 데이터센터 현장에서 직접 전기를 만드는 방식으로 돌아서고 있다. 골드만삭스는 앞으로 늘어날 데이터센터 전력 용량의 약 3분의 1이 기존 전력망과 분리된 형태로 구축될 수 있다고 봤다. 국내 전력주의 수혜 범위도 송배전 설비에서 가스터빈·발전엔진 등 발전 설비로 넓어지는 모습이다.",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/202612313653i",
+    "lang": "ko",
+    "labels": [
+      "전력",
+      "전력망"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "bottleneck",
+    "title": "中 \"2027년 AI 연산력 더 부족해진다\"…자국산 7나노 생산능력·수율이 발목",
+    "summary": "중국 제몐신문은 2027년 AI 연산 자원이 올해보다 더 빠듯해질 것으로 전망했다. 자국산 7나노 공정의 생산능력과 수율이 모두 부족해 칩 설계사들이 물량 확보 경쟁을 벌이고 있으며, 업계에서는 2030년 전후에야 뚜렷이 개선될 것으로 본다. 2026년 상반기 중국산 AI 칩 출하량은 약 120만~130만 개였지만 대형 인터넷 기업에 실제로 들어간 물량은 30만~40만 개에 그쳤다는 증언도 나왔다.",
+    "source": "제몐신문 (시나테크)",
+    "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfsswh6052751.shtml",
+    "lang": "zh",
+    "labels": [
+      "파운드리",
+      "GPU물량"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "bottleneck",
+    "title": "SK하이닉스, ASML DUV 노광장비 9조3천억 원어치 선주문…긴 제작·납기 감안해 2028년 말까지 도입",
+    "summary": "SK하이닉스가 ASML의 심자외선(DUV) 노광장비를 약 65억3천만 유로(69억 달러)에 사들이기로 했다고 12월 30일 공시했다. AI 메모리 수요에 대응한 증설용으로, 장비 제작과 납품에 걸리는 기간을 고려해 미리 물량을 확보한다는 설명이다. 도입 완료 예정일은 2028년 12월 31일이며 협의에 따라 바뀔 수 있다.",
+    "source": "The Star (Reuters)",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/south-korea039s-sk-hynix-to-acquire-duv-scanners-from-asml-for-69-billion",
+    "lang": "en",
+    "labels": [
+      "장비",
+      "메모리"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "bottleneck",
+    "title": "구글, 새해 첫날 픽셀 11 가격 최대 350달러 인상…메모리 '공급 현실' 반영",
+    "summary": "구글이 1월 1일부터 픽셀 11 시리즈 대부분의 가격을 올렸다. 고용량 모델의 인상 폭이 커서 1TB 픽셀 11 프로는 350달러 오른 1,799달러가 됐고, 영국·독일·일본·인도 등에서도 가격이 조정됐다. 구글은 앞서 메모리의 '공급 현실'에 맞춰 가격을 유동적으로 조정하겠다고 밝힌 바 있다.",
+    "source": "Yahoo Tech",
+    "url": "https://tech.yahoo.com/phones/articles/most-pixel-11-models-seeing-143000379.html",
+    "lang": "en",
+    "labels": [
+      "메모리"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "tech",
+    "title": "머스크 \"반도체 변압기가 미래\"…테슬라, 7.4MW급 '파워코어'로 AI 데이터센터 전력 시장 겨냥",
+    "summary": "일론 머스크가 12월 30일 반도체 변압기(SST)가 미래라고 언급하면서 테슬라의 '파워코어'가 다시 주목받았다. 11월 공개된 파워코어는 중전압 변압기와 인버터, 차단기를 한 장치에 통합한 제품으로, 중전압 전기를 서버용 800V 직류로 바로 바꿔 전력 변환 단계를 줄인다. 2027년 가동이 목표이며 아직 가격이나 고객사는 공개되지 않았다.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/articles/musk-solid-state-transformers-future-135130051.html",
+    "lang": "en",
+    "labels": [
+      "변압기",
+      "전력"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "category": "service",
+    "title": "페르미, 익명의 하이퍼스케일러와 605MW 규모 텍사스 AI 캠퍼스 전대차 계약",
+    "summary": "페르미가 텍사스 카슨카운티의 '프로젝트 마타도르' 부지에서 투자등급 하이퍼스케일러와 605MW 규모의 전대차 계약을 맺었다고 12월 30일 발표했다. 전력은 2027년 3분기부터 2028년 2분기까지 단계적으로 공급하며 이후 약 1GW까지 늘릴 수 있다. 다만 2027년 3월 31일까지 추가 조건에 합의하지 못하면 고객사가 계약을 해지할 수 있다.",
+    "source": "Construction Review Online",
+    "url": "https://constructionreviewonline.com/fermi-signs-605mw-hyperscaler-sublease-at-project-matador-in-carson-county-texas/",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2027-01-01",
+    "category": "service",
+    "title": "오브젠, 신한카드 마케팅 플랫폼·AI 에이전트 솔루션 12억 원에 공급",
+    "summary": "오브젠이 신한카드의 통합 마케팅 플랫폼 구축 사업에 마케팅 시스템과 AI 에이전트 솔루션을 공급하는 12억 원 규모 계약을 LG CNS와 체결했다고 12월 30일 공시했다. 최근 매출액의 5.13%에 해당하며, 계약 기간은 2026년 12월 29일부터 2028년 1월 21일까지다.",
+    "source": "한국경제",
+    "url": "https://www.hankyung.com/article/202612300764L",
+    "lang": "ko",
+    "labels": []
+  },
+  {
+    "date": "2027-01-01",
+    "category": "other",
+    "title": "美, 정제구리에 15% 관세 부과…구리값 급등, 미국 밖 공급 부족 우려",
+    "summary": "트럼프 대통령이 2027년 1월 1일부터 정제구리 수입품에 15% 관세를 매기고 2028년에는 30%로 올리기로 했다. 발표 직후 뉴욕 구리 선물이 급등했고 런던과 상하이 가격도 함께 뛰었다. 관세를 앞두고 미국으로 물량이 쏠린 탓에 다른 지역의 구리 수급이 계속 빠듯할 것이라는 전망이 나온다.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "lang": "en",
+    "labels": []
+  },
+  {
+    "date": "2027-01-01",
+    "category": "other",
+    "title": "해양 에너지업계 2026년 결산…대형 투자 잇따랐지만 시추선·선단 부족이 걸림돌",
+    "summary": "해양 에너지 전문매체 오프쇼어에너지는 2026년에 해상 석유·가스·LNG 분야의 수십억 달러대 최종투자결정이 이어졌다고 정리했다. 같은 시기 중동과 러시아발 공급 차질이 겹쳤고, 시추선과 작업 선단의 공급 여력도 빠듯했다고 짚었다.",
+    "source": "Offshore Energy",
+    "url": "https://www.offshore-energy.biz/2027/01/01/2026-off-the-clock-supply-shocks-and-infrastructure-bottlenecks-collide-with-mega-deals-and-crude-rebound",
+    "lang": "en",
+    "labels": []
   }
 ]
